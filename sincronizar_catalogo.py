@@ -1,7 +1,6 @@
 """Aplica lotes normalizados ao catálogo local. Não acede ao CITS."""
 import argparse
 from contextlib import contextmanager
-import fcntl
 import json
 import os
 from pathlib import Path
@@ -41,8 +40,17 @@ def ler_apresentacoes(caminho=CATALOGO):
 
 @contextmanager
 def bloquear(caminho):
-    with caminho.with_suffix('.lock').open('a') as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX)
+    with caminho.with_suffix('.lock').open('a+b') as lock:
+        if os.name == 'nt':
+            import msvcrt
+
+            lock.seek(0)
+            msvcrt.locking(lock.fileno(), msvcrt.LK_LOCK, 1)
+        else:
+            import fcntl
+
+            fcntl.flock(lock, fcntl.LOCK_EX)
+        # Fechar o ficheiro liberta o bloqueio mesmo se a atualização falhar.
         yield
 
 
