@@ -6,7 +6,7 @@ import re
 from unicodedata import normalize
 
 from exportar_leitura_rcm import formatar_leitura
-from propor_regras_rcm import propor_regras
+from propor_regras_rcm import VERSAO_PROPOSTAS, propor_regras
 from rcm import ler_rcm
 from sincronizar_catalogo import CATALOGO, bloquear, guardar, indice, ler_json
 
@@ -73,7 +73,8 @@ def importar(pasta, catalogo):
             try:
                 conteudo = pdf.read_bytes()
                 assinatura = sha256(conteudo).hexdigest()
-                if vistos.get(pdf.name) == assinatura and leitura_path.exists() and proposta_path.exists():
+                assinatura_importacao = f'{VERSAO_PROPOSTAS}:{assinatura}'
+                if vistos.get(pdf.name) == assinatura_importacao and leitura_path.exists() and proposta_path.exists():
                     print(f'{pdf.name}: já processado')
                     continue
                 leitura = ler_rcm(conteudo)
@@ -96,7 +97,7 @@ def importar(pasta, catalogo):
                     registos[registo['id']] = registo
                     adicionadas += 1
             if apresentacoes:
-                vistos[pdf.name] = assinatura
+                vistos[pdf.name] = assinatura_importacao
                 print(f'{pdf.name}: {adicionadas} apresentação(ões) nova(s)')
             else:
                 print(f'{pdf.name}: identificação incompleta, verificar o texto extraído')

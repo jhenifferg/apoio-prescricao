@@ -21,6 +21,37 @@ PADROES = re.compile(
 )
 
 
+VERSAO_PROPOSTAS = 2
+FREQUENCIA = re.compile(
+    r"dividid[oa]s?\s+(?:por|em)\s+([1-9]\d*)\s+doses?\b"
+    r"|\b([1-9]\d*)\s*(?:x\s*/?\s*dia|vezes?\s+(?:ao|por)\s+dia)\b",
+    re.I,
+)
+ALTERNATIVA = re.compile(r"\buma\s*\(preferencial\)\s*ou\s*até\s*duas\s+doses", re.I)
+
+
+def estruturar_regra(tipo, intervalo, contexto, associacao_incerta):
+    frequencias = []
+    preferencial = None
+    if not associacao_incerta:
+        frequencias = sorted({int(m[1] or m[2]) for m in FREQUENCIA.finditer(contexto)})
+        if ALTERNATIVA.search(contexto) and not frequencias:
+            frequencias, preferencial = [1, 2], 1
+    pendencias = ['Confirmar indicação, população, apresentação, limites e ajustes no RCM.']
+    if intervalo is None:
+        pendencias.append('Confirmar a unidade, os limites ou os componentes da dose.')
+    if not frequencias:
+        pendencias.append('Confirmar a frequência de administração.')
+    return {
+        'estado': 'pendente_revisao',
+        'tipo_calculo': tipo,
+        'dose': intervalo,
+        'administracoes_por_dia': frequencias,
+        'frequencia_preferencial': preferencial,
+        'pendencias': pendencias,
+    }
+
+
 def blocos(trechos):
     """Preserva o contexto do parágrafo e as páginas que o sustentam."""
     bloco = []
@@ -40,7 +71,8 @@ def propor_regras(leitura):
     for bloco in blocos(secao['trechos'] if secao else []):
         excerto = ' '.join(t['texto'].strip() for t in bloco)
         paginas = sorted({t['pagina'] for t in bloco})
-        for ocorrencia in PADROES.finditer(excerto):
+        ocorrencias = list(PADROES.finditer(excerto))
+        for ocorrencia in ocorrencias:
             limites = None
             if ocorrencia['composto']:
                 tipo = 'dose_por_peso_multicomponente'
@@ -56,9 +88,13 @@ def propor_regras(leitura):
                 'tipo': tipo,
                 'expressao': ocorrencia.group(),
                 'intervalo': limites,
+                'regra_proposta': estruturar_regra(
+                    tipo, limites, excerto[ocorrencia.end():], len(ocorrencias) != 1,
+                ),
                 'fonte': {'secao': '4.2', 'paginas': paginas, 'excerto': excerto},
             })
     return {
+        'versao_propostas': VERSAO_PROPOSTAS,
         'estado': 'pendente_revisao' if candidatos else 'sem_candidatos',
         'secao_4_2_encontrada': bool(secao),
         'paginas_sem_texto': leitura['paginas_sem_texto'],
