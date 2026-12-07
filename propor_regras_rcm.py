@@ -130,10 +130,27 @@ def propor_regras(leitura):
                 if 0 < primeiro <= segundo:
                     limites = {'minimo': primeiro, 'maximo': segundo, 'unidade': 'mg/kg/dia'}
             else:
-                tipo = 'dose_por_peso_periodicidade_a_confirmar'
+                    tipo = 'dose_por_peso_periodicidade_a_confirmar'
+            antes = excerto[:ocorrencia.start()].rstrip()
+            depois = excerto[ocorrencia.end():]
+            papel_expressao = None
+
+            if tipo == 'dose_por_peso_periodicidade_a_confirmar':
+                if re.search(r'\bdose\s+única\s+habitual\s+é\s+de$', antes, re.IGNORECASE):
+                    papel_expressao = 'intervalo_por_administracao'
+                elif (
+                    re.search(r'\baté\s+um\s+máximo\s+de$', antes, re.IGNORECASE)
+                    and re.match(
+                        r'\s+de\s+peso\s+corporal\s+de\s+dose\s+total\s+diária\b',
+                        depois,
+                        re.IGNORECASE,
+                    )
+                ):
+                    papel_expressao = 'maximo_diario'
             candidatos.append({
                 'tipo': tipo,
                 'expressao': ocorrencia.group(),
+                'papel_expressao': papel_expressao,
                 'intervalo': limites,
                 'contexto_populacao': contexto_populacao,
                 **estruturar_intervalo_multicomponente(ocorrencia, excerto),
