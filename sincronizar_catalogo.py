@@ -97,7 +97,7 @@ def aplicar(lote, caminho=CATALOGO):
             for identificador in removidas:
                 registos.pop(identificador, None)
             registos.update(alteracoes)
-        guardar(caminho, {'versao': versao, 'apresentacoes': list(registos.values())})
+        guardar(caminho, {**atual, 'versao': versao, 'apresentacoes': list(registos.values())})
         return True
 
 

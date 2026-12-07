@@ -7,11 +7,15 @@ from rcm import ler_rcm
 
 
 def relatorio(pdf):
-    linhas = [pdf.name, '', 'Secção 4.2 — Posologia e modo de administração', '']
     try:
         leitura = ler_rcm(pdf.read_bytes())
     except Exception as erro:
-        return '\n'.join([*linhas, f'Falha de leitura ({type(erro).__name__}).', ''])
+        return f'{pdf.name}\n\nFalha de leitura ({type(erro).__name__}).\n'
+    return formatar_leitura(pdf.name, leitura)
+
+
+def formatar_leitura(nome, leitura):
+    linhas = [nome, '', 'Secção 4.2 — Posologia e modo de administração', '']
 
     trechos = leitura['secoes'].get('4.2', {}).get('trechos', [])
     paginas = sorted({trecho['pagina'] for trecho in trechos})

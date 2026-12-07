@@ -134,6 +134,21 @@ async function atualizarCalculo() {
             for (const motivo of dados.pendencias ?? []) estado.append(criar('p', motivo));
             resultado.append(estado);
         }
+        for (const proposta of dados.propostas_rcm ?? []) {
+            const painel = criar('details', '', 'nota');
+            painel.append(criar('summary', 'Proposta automática por rever · ' + proposta.expressao));
+            if (proposta.dose) {
+                const {minimo, maximo, unidade} = proposta.dose;
+                painel.append(criar('p', `${formatar(minimo)}–${formatar(maximo)} ${unidade}`));
+            }
+            if (proposta.administracoes_por_dia.length) {
+                painel.append(criar('p', 'Administrações por dia identificadas · ' +
+                    proposta.administracoes_por_dia.join(' ou ')));
+            }
+            painel.append(criar('p', proposta.fonte.excerto), fonte(proposta.fonte));
+            for (const pendencia of proposta.pendencias) painel.append(criar('p', pendencia));
+            resultado.append(painel);
+        }
         const intervalo = valores => valores[0] === valores[1] ? formatar(valores[0]) : valores.map(formatar).join('–');
         for (const c of dados.calculos ?? []) {
             const cartao = criar('section', '', 'dose');

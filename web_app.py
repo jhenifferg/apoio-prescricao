@@ -55,9 +55,33 @@ def calcular_ajuste(caso):
     ]}
 
 
+def propostas_catalogo(medicamento):
+    prefixo = 'RCM · '
+    origem = medicamento.get('fonte_catalogo', '')
+    if not origem.startswith(prefixo):
+        return []
+    nome = origem[len(prefixo):]
+    if Path(nome).name != nome or Path(nome).suffix.lower() != '.pdf':
+        return []
+    caminho = WEB.parent / 'propostas-rcm' / 'automaticas' / (nome + '.json')
+    try:
+        dados = json.loads(caminho.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return []
+    identificador = medicamento['id'].removeprefix('catalogo:')
+    if not any(a['id'] == identificador for a in dados.get('apresentacoes_extraidas', [])):
+        return []
+    return [
+        dict(c['regra_proposta'], expressao=c['expressao'],
+             fonte=dict(c['fonte'], documento=nome))
+        for c in dados.get('candidatos', []) if 'regra_proposta' in c
+    ]
+
+
 def analisar_caso(caso, medicamento):
     if medicamento.get('somente_catalogo'):
-        return {'pendencias': ['Apresentação de catálogo. Cálculo indisponível até existir uma regra associada e revista.']}
+        return {'pendencias': ['Apresentação de catálogo. Cálculo indisponível até existir uma regra associada e revista.'],
+                'propostas_rcm': propostas_catalogo(medicamento)}
     if caso.get('gravidez') or caso.get('aleitamento'):
         return {'pendencias': ['Neste episódio, consulta a informação da ficha.']}
     if medicamento['id'] == PILOTO['id']:
