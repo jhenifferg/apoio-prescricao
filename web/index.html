@@ -21,6 +21,15 @@
 <div id="materna"></div><div id="perguntas"></div><div id="resultado" aria-live="polite"></div>
 </section></article>
 </div>
+<section class="card rcm"><h2>Extrair propostas de um RCM</h2>
+<p>Carrega um PDF para procurar expressões de dose por peso na secção 4.2. As propostas ficam pendentes de revisão clínica.</p>
+<form id="form-rcm">
+<label>RCM em PDF<input id="pdf-rcm" type="file" accept=".pdf,application/pdf" required></label>
+<button type="submit">Extrair propostas</button>
+</form>
+<p id="estado-rcm" role="status"></p>
+<div id="propostas-rcm"></div>
+</section>
 </main>
 <script src="/app.js" defer></script>
 </html>
