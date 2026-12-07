@@ -247,9 +247,14 @@ el('form-rcm').addEventListener('submit', async evento => {
                 linhas.push(`Administrações por dia: ${frequencia}`);
             }
 
+                        const mensagensPorPapel = {
+                intervalo_por_administracao: 'Frequência de administração por confirmar.',
+                maximo_diario: 'Limite diário identificado no excerto.',
+            };
             const descricao = linhas.join(' · ') ||
-
+                mensagensPorPapel[candidato.papel_expressao] ||
                 'Estrutura ou periodicidade a confirmar.';
+
             detalhe.append(criar('summary', candidato.expressao),
                 criar('p', descricao),
                 criar('p', 'Secção ' + candidato.fonte.secao + ' · p. ' + candidato.fonte.paginas.join(', ')),
@@ -261,7 +266,11 @@ el('form-rcm').addEventListener('submit', async evento => {
                     `Contexto no RCM: ${contexto.texto} (p. ${contexto.pagina})`
                 ));
             }
-
+            if (candidato.papel_expressao === 'intervalo_por_administracao') {
+                detalhe.append(criar('p', 'Tipo de proposta: intervalo por administração'));
+            } else if (candidato.papel_expressao === 'maximo_diario') {
+                detalhe.append(criar('p', 'Tipo de proposta: máximo diário'));
+            }
             propostas.append(detalhe);
         }
 
