@@ -31,3 +31,9 @@ separar o cálculo da interface. A app web em React envia o caso à API em pytho
 ## Protótipo web
 
 Executa `python3 web_app.py` e abre <http://127.0.0.1:8765>. Usa apenas casos fictícios.
+
+## Propostas a partir de um RCM
+
+Instala as dependências com `python -m pip install -r requirements.txt`. No protótipo web, abre **Extrair propostas de um RCM**, carrega um PDF até 10 MB e descarrega o JSON para revisão. Também podes usar `python propor_regras_rcm.py caminho/para/rcm.pdf`.
+
+A extração procura expressões de dose por peso na secção 4.2 de PDFs com texto. Regista o excerto, as páginas e o SHA-256 do documento. As propostas ficam separadas do catálogo e o motor de cálculo continua a usar as regras configuradas nesse catálogo. Indicações, condições de aplicação e frequências precisam de revisão. PDFs digitalizados podem exigir OCR.

@@ -196,3 +196,96 @@ fetch('/api/catalogo').then(r => r.json()).then(dados => {
     catalogo = dados;
     atualizarOpcoes();
 }).catch(() => el('resultado').append(criar('p', 'Não foi possível carregar o catálogo.')));
+
+el('form-rcm').addEventListener('submit', async evento => {
+    evento.preventDefault();
+    const ficheiro = el('pdf-rcm').files[0];
+    if (!ficheiro) return;
+    const estado = el('estado-rcm');
+    const propostas = el('propostas-rcm');
+    const botao = evento.currentTarget.querySelector('button');
+    propostas.replaceChildren();
+    if (ficheiro.size > 10 * 1024 * 1024) {
+        estado.textContent = 'Seleciona um PDF até 10 MB.';
+        return;
+    }
+    botao.disabled = true;
+    el('pdf-rcm').disabled = true;
+    estado.textContent = 'A analisar o PDF…';
+    try {
+        const resposta = await fetch('/api/rcm/propor', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/pdf'},
+            body: ficheiro
+        });
+        const dados = await resposta.json();
+        if (!resposta.ok) throw new Error(dados.erro);
+        const candidatos = dados.candidatos;
+        estado.textContent = !dados.secao_4_2_encontrada ? 'Secção 4.2 não localizada.'
+            : candidatos.length ? candidatos.length + ' propostas para revisão.'
+            : 'Não foram encontradas expressões suportadas na secção 4.2.';
+        if (dados.paginas_sem_texto.length) {
+            propostas.append(criar('p', 'Páginas sem texto extraível: ' + dados.paginas_sem_texto.join(', ') + '.'));
+        }
+        for (const candidato of candidatos) {
+            const detalhe = criar('details');
+            const intervalo = candidato.intervalo;
+            const componentes = candidato.intervalos_por_componente ?? [];
+            const frequencia = candidato.administracoes_por_dia;
+
+            const descreverIntervalo = ({minimo, maximo, unidade}) =>
+                `${formatar(minimo)} a ${formatar(maximo)} ${unidade}`;
+
+            const linhas = componentes.map(componente =>
+                `Componente ${componente.ordem}: ${descreverIntervalo(componente)}`
+            );
+
+            if (!linhas.length && intervalo) {
+                linhas.push(descreverIntervalo(intervalo));
+            }
+            if (frequencia != null) {
+                linhas.push(`Administrações por dia: ${frequencia}`);
+            }
+
+            const descricao = linhas.join(' · ') ||
+
+                'Estrutura ou periodicidade a confirmar.';
+            detalhe.append(criar('summary', candidato.expressao),
+                criar('p', descricao),
+                criar('p', 'Secção ' + candidato.fonte.secao + ' · p. ' + candidato.fonte.paginas.join(', ')),
+                criar('p', candidato.fonte.excerto));
+                        const contexto = candidato.contexto_populacao;
+            if (contexto) {
+                detalhe.append(criar(
+                    'p',
+                    `Contexto no RCM: ${contexto.texto} (p. ${contexto.pagina})`
+                ));
+            }
+
+            propostas.append(detalhe);
+        }
+
+        if (candidatos.length) {
+            const descarregar = criar('button', 'Descarregar propostas em JSON');
+            descarregar.addEventListener('click', () => {
+                const relatorio = {documento: ficheiro.name, ...dados};
+                const url = URL.createObjectURL(new Blob([JSON.stringify(relatorio, null, 2)], {type: 'application/json'}));
+                const link = criar('a');
+                link.href = url;
+                link.download = ficheiro.name.replace(/\.pdf$/i, '') + '.propostas.json';
+                link.click();
+                setTimeout(() => URL.revokeObjectURL(url), 1000);
+            });
+            propostas.append(descarregar);
+        }
+    } catch (erro) {
+        estado.textContent = erro.message || 'Não foi possível extrair propostas.';
+    } finally {
+        botao.disabled = false;
+        el('pdf-rcm').disabled = false;
+    }
+});
+el('pdf-rcm').addEventListener('change', () => {
+    el('estado-rcm').textContent = '';
+    el('propostas-rcm').replaceChildren();
+});

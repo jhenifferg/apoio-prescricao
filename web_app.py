@@ -2,6 +2,9 @@
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import math
+from pypdf.errors import PdfReadError
+from propor_regras_rcm import propor_regras
+from rcm import ler_rcm
 from pathlib import Path
 
 from dados import carregar_medicamentos
@@ -131,7 +134,25 @@ class Handler(BaseHTTPRequestHandler):
         else:
             self.send_error(404)
 
+    def propor_rcm(self):
+        try:
+            tamanho = int(self.headers.get('Content-Length', 0))
+            if not 0 < tamanho <= 10 * 1024 * 1024:
+                self.json({'erro': 'Seleciona um PDF até 10 MB.'}, 413)
+                return
+            if self.headers.get_content_type() != 'application/pdf':
+                self.json({'erro': 'O ficheiro deve ser um PDF.'}, 415)
+                return
+            leitura = ler_rcm(self.rfile.read(tamanho))
+        except (ValueError, OSError, PdfReadError):
+            self.json({'erro': 'Não foi possível ler o PDF.'}, 400)
+            return
+        self.json({'sha256': leitura['sha256'], **propor_regras(leitura)})
+
     def do_POST(self):
+        if self.path == '/api/rcm/propor':
+            self.propor_rcm()
+            return
         if self.path != '/api/analisar':
             self.send_error(404)
             return

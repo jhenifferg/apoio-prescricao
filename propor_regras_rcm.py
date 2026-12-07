@@ -64,13 +64,60 @@ def blocos(trechos):
     if bloco:
         yield bloco
 
+INTERVALO_COMPONENTES = re.compile(
+    rf"({NUMERO})\s*mg\s*/\s*({NUMERO})\s*{POR_PESO}{POR_DIA}"
+    rf"\s+a\s+({NUMERO})\s*mg\s*/\s*({NUMERO})\s*{POR_PESO}{POR_DIA}",
+    re.IGNORECASE,
+)
+
+FREQUENCIA_APOS_INTERVALO = re.compile(
+    r"\s+dividid[oa]s?\s+(?:por|em)\s+([1-9]\d*)\s+doses?\b",
+    re.IGNORECASE,
+)
+
+
+def estruturar_intervalo_multicomponente(ocorrencia, excerto):
+    intervalo = INTERVALO_COMPONENTES.fullmatch(ocorrencia.group())
+    if not intervalo:
+        return {}
+
+    minimo_1, minimo_2, maximo_1, maximo_2 = (
+        float(valor.replace(",", ".")) for valor in intervalo.groups()
+    )
+    if not (0 < minimo_1 <= maximo_1 and 0 < minimo_2 <= maximo_2):
+        return {}
+
+    frequencia = FREQUENCIA_APOS_INTERVALO.match(excerto, ocorrencia.end())
+    return {
+        "intervalos_por_componente": [
+            {"ordem": 1, "minimo": minimo_1, "maximo": maximo_1, "unidade": "mg/kg/dia"},
+            {"ordem": 2, "minimo": minimo_2, "maximo": maximo_2, "unidade": "mg/kg/dia"},
+        ],
+        "administracoes_por_dia": int(frequencia.group(1)) if frequencia else None,
+    }
+
 
 def propor_regras(leitura):
     secao = leitura['secoes'].get('4.2')
     candidatos = []
-    for bloco in blocos(secao['trechos'] if secao else []):
+    blocos_secao = list(blocos(secao['trechos'] if secao else []))
+    for indice, bloco in enumerate(blocos_secao):
         excerto = ' '.join(t['texto'].strip() for t in bloco)
         paginas = sorted({t['pagina'] for t in bloco})
+        contexto_populacao = None
+        trechos_anteriores = (
+            trecho
+            for anterior in reversed(blocos_secao[:indice])
+            for trecho in reversed(anterior)
+        )
+        for trecho in trechos_anteriores:
+            if trecho['pagina'] != paginas[0]:
+                break
+
+            titulo = trecho['texto'].strip()
+            if re.fullmatch(r'Crianças\s*<\s*\d+(?:[,.]\d+)?\s*kg', titulo, re.IGNORECASE):
+                contexto_populacao = {'texto': titulo, 'pagina': trecho['pagina']}
+                break
         ocorrencias = list(PADROES.finditer(excerto))
         for ocorrencia in ocorrencias:
             limites = None
@@ -88,6 +135,8 @@ def propor_regras(leitura):
                 'tipo': tipo,
                 'expressao': ocorrencia.group(),
                 'intervalo': limites,
+                'contexto_populacao': contexto_populacao,
+                **estruturar_intervalo_multicomponente(ocorrencia, excerto),
                 'regra_proposta': estruturar_regra(
                     tipo, limites, excerto[ocorrencia.end():], len(ocorrencias) != 1,
                 ),
@@ -100,7 +149,6 @@ def propor_regras(leitura):
         'paginas_sem_texto': leitura['paginas_sem_texto'],
         'candidatos': candidatos,
     }
-
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
