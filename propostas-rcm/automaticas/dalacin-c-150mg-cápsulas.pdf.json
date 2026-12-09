@@ -1,0 +1,445 @@
+{
+  "documento": "dalacin-c-150mg-cápsulas.pdf",
+  "sha256": "5ed2c3903f48ff458fcce80bdb748fd4ad8f75541b3fb022fa3c225ed7c6a115",
+  "apresentacoes_extraidas": [
+    {
+      "id": "rcm-0e8fe708263391b5d44c",
+      "nome": "Dalacin C",
+      "substancia_ativa": "clindamicina",
+      "apresentacao": "150 mg cápsulas",
+      "fonte_catalogo": "RCM · dalacin-c-150mg-cápsulas.pdf"
+    }
+  ],
+  "versao_propostas": 5,
+  "estado": "pendente_revisao",
+  "secao_4_2_encontrada": true,
+  "paginas_sem_texto": [],
+  "candidatos": [
+    {
+      "tipo": "dose_diaria_por_peso",
+      "expressao": "8-25 mg/kg/dia",
+      "intervalo": {
+        "minimo": 8.0,
+        "maximo": 25.0,
+        "unidade": "mg/kg/dia"
+      },
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_diaria_por_peso",
+        "dose": {
+          "minimo": 8.0,
+          "maximo": 25.0,
+          "unidade": "mg/kg/dia"
+        },
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          2
+        ],
+        "excerto": "Doses de 8-25 mg/kg/dia em 3 ou 4 doses iguais"
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "2,0 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Tratamento da doença inflamatória pélvica em doentes internados Administrar 900 mg de fosfato de clindamicina intravenoso (IV) diariamente, de 8 em 8 horas, concomitantemente com um antibiótico de espetro apropriado para aeróbios Gram-negativo por via intravenosa; por ex., 2,0 mg/kg de gentamicina seguindo-se a administração diária de 1,5 mg/kg, de 8 em 8 horas, em doentes com função renal normal. Manter a administração oral diária de 450 mg de cloridrato de clindamicina, de 6 em 6 horas, de forma a completar 10-14 dias totais de tratamento."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "1,5 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Tratamento da doença inflamatória pélvica em doentes internados Administrar 900 mg de fosfato de clindamicina intravenoso (IV) diariamente, de 8 em 8 horas, concomitantemente com um antibiótico de espetro apropriado para aeróbios Gram-negativo por via intravenosa; por ex., 2,0 mg/kg de gentamicina seguindo-se a administração diária de 1,5 mg/kg, de 8 em 8 horas, em doentes com função renal normal. Manter a administração oral diária de 450 mg de cloridrato de clindamicina, de 6 em 6 horas, de forma a completar 10-14 dias totais de tratamento."
+      }
+    },
+    {
+      "tipo": "dose_diaria_por_peso",
+      "expressao": "20 mg/kg/dia",
+      "intervalo": {
+        "minimo": 20.0,
+        "maximo": 20.0,
+        "unidade": "mg/kg/dia"
+      },
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_diaria_por_peso",
+        "dose": {
+          "minimo": 20.0,
+          "maximo": 20.0,
+          "unidade": "mg/kg/dia"
+        },
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [
+          "adultos"
+        ],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Malária não complicada por Plasmodium falciparum Adultos: Sulfato de quinina 650 mg por via oral, 3 vezes por dia, durante 3 ou 7 dias em associação com clindamicina 20 mg/kg/dia, por via oral, dividido em 3 tomas diárias durante 7 dias."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "10 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [
+          "criancas"
+        ],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Crianças: Sulfato de quinina 10 mg/kg por via oral, 3 vezes por dia, durante 3 ou 7 dias em associação com clindamicina 20 mg/kg/dia, por via oral, dividido em 3 tomas diárias durante 7 dias."
+      }
+    },
+    {
+      "tipo": "dose_diaria_por_peso",
+      "expressao": "20 mg/kg/dia",
+      "intervalo": {
+        "minimo": 20.0,
+        "maximo": 20.0,
+        "unidade": "mg/kg/dia"
+      },
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_diaria_por_peso",
+        "dose": {
+          "minimo": 20.0,
+          "maximo": 20.0,
+          "unidade": "mg/kg/dia"
+        },
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [
+          "criancas"
+        ],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Crianças: Sulfato de quinina 10 mg/kg por via oral, 3 vezes por dia, durante 3 ou 7 dias em associação com clindamicina 20 mg/kg/dia, por via oral, dividido em 3 tomas diárias durante 7 dias."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "10 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [
+          "adultos"
+        ],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Malária grave Adultos: Gluconato de quinidina 10 mg/kg dose de carga intravenosa durante 1-2 h, depois 0,02 mg/kg/min por perfusão contínua, pelo menos, durante 24 h (para uma posologia alternativa ver informação do fármaco quinidina). Quando a densidade parasitária for inferior a 1% e o doente possa tomar a medicação por via oral, o tratamento deve ser terminado com quinina por via oral, com a dose como acima descrito, em associação com clindamicina 20 mg/kg/dia por via oral, divida em 3 tomas diárias, durante 7 dias. Se o doente não for capaz de tomar a medicação por via oral, deve ser administrada uma dose de carga 10 mg/kg IV seguida de 5 mg/kg IV, a cada 8 h. Evitar rápida administração IV. Trocar para administração oral de clindamicina (dose como descrita acima) assim que o doente possa tomar medicação por via oral. Duração do tratamento: 7 dias."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "0,02 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [
+          "adultos"
+        ],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Malária grave Adultos: Gluconato de quinidina 10 mg/kg dose de carga intravenosa durante 1-2 h, depois 0,02 mg/kg/min por perfusão contínua, pelo menos, durante 24 h (para uma posologia alternativa ver informação do fármaco quinidina). Quando a densidade parasitária for inferior a 1% e o doente possa tomar a medicação por via oral, o tratamento deve ser terminado com quinina por via oral, com a dose como acima descrito, em associação com clindamicina 20 mg/kg/dia por via oral, divida em 3 tomas diárias, durante 7 dias. Se o doente não for capaz de tomar a medicação por via oral, deve ser administrada uma dose de carga 10 mg/kg IV seguida de 5 mg/kg IV, a cada 8 h. Evitar rápida administração IV. Trocar para administração oral de clindamicina (dose como descrita acima) assim que o doente possa tomar medicação por via oral. Duração do tratamento: 7 dias."
+      }
+    },
+    {
+      "tipo": "dose_diaria_por_peso",
+      "expressao": "20 mg/kg/dia",
+      "intervalo": {
+        "minimo": 20.0,
+        "maximo": 20.0,
+        "unidade": "mg/kg/dia"
+      },
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_diaria_por_peso",
+        "dose": {
+          "minimo": 20.0,
+          "maximo": 20.0,
+          "unidade": "mg/kg/dia"
+        },
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Malária grave Adultos: Gluconato de quinidina 10 mg/kg dose de carga intravenosa durante 1-2 h, depois 0,02 mg/kg/min por perfusão contínua, pelo menos, durante 24 h (para uma posologia alternativa ver informação do fármaco quinidina). Quando a densidade parasitária for inferior a 1% e o doente possa tomar a medicação por via oral, o tratamento deve ser terminado com quinina por via oral, com a dose como acima descrito, em associação com clindamicina 20 mg/kg/dia por via oral, divida em 3 tomas diárias, durante 7 dias. Se o doente não for capaz de tomar a medicação por via oral, deve ser administrada uma dose de carga 10 mg/kg IV seguida de 5 mg/kg IV, a cada 8 h. Evitar rápida administração IV. Trocar para administração oral de clindamicina (dose como descrita acima) assim que o doente possa tomar medicação por via oral. Duração do tratamento: 7 dias."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "10 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Malária grave Adultos: Gluconato de quinidina 10 mg/kg dose de carga intravenosa durante 1-2 h, depois 0,02 mg/kg/min por perfusão contínua, pelo menos, durante 24 h (para uma posologia alternativa ver informação do fármaco quinidina). Quando a densidade parasitária for inferior a 1% e o doente possa tomar a medicação por via oral, o tratamento deve ser terminado com quinina por via oral, com a dose como acima descrito, em associação com clindamicina 20 mg/kg/dia por via oral, divida em 3 tomas diárias, durante 7 dias. Se o doente não for capaz de tomar a medicação por via oral, deve ser administrada uma dose de carga 10 mg/kg IV seguida de 5 mg/kg IV, a cada 8 h. Evitar rápida administração IV. Trocar para administração oral de clindamicina (dose como descrita acima) assim que o doente possa tomar medicação por via oral. Duração do tratamento: 7 dias."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "5 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Malária grave Adultos: Gluconato de quinidina 10 mg/kg dose de carga intravenosa durante 1-2 h, depois 0,02 mg/kg/min por perfusão contínua, pelo menos, durante 24 h (para uma posologia alternativa ver informação do fármaco quinidina). Quando a densidade parasitária for inferior a 1% e o doente possa tomar a medicação por via oral, o tratamento deve ser terminado com quinina por via oral, com a dose como acima descrito, em associação com clindamicina 20 mg/kg/dia por via oral, divida em 3 tomas diárias, durante 7 dias. Se o doente não for capaz de tomar a medicação por via oral, deve ser administrada uma dose de carga 10 mg/kg IV seguida de 5 mg/kg IV, a cada 8 h. Evitar rápida administração IV. Trocar para administração oral de clindamicina (dose como descrita acima) assim que o doente possa tomar medicação por via oral. Duração do tratamento: 7 dias."
+      }
+    },
+    {
+      "tipo": "dose_diaria_por_peso",
+      "expressao": "20 mg/kg/dia",
+      "intervalo": {
+        "minimo": 20.0,
+        "maximo": 20.0,
+        "unidade": "mg/kg/dia"
+      },
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_diaria_por_peso",
+        "dose": {
+          "minimo": 20.0,
+          "maximo": 20.0,
+          "unidade": "mg/kg/dia"
+        },
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [
+          "adultos",
+          "criancas"
+        ],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Crianças: Gluconato de quinidina na mesma posologia e recomendações dos adultos em associação com clindamicina 20 mg/kg/dia por via oral, divida em 3 tomas diárias, durante 7 dias. Se o doente não for capaz de tomar a medicação por via oral, deve ser administrada uma dose de carga de 10 mg/kg IV seguida de 5 mg/kg IV, a cada 8 h. Evitar rápida administração IV. Trocar para administração oral de"
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "10 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Crianças: Gluconato de quinidina na mesma posologia e recomendações dos adultos em associação com clindamicina 20 mg/kg/dia por via oral, divida em 3 tomas diárias, durante 7 dias. Se o doente não for capaz de tomar a medicação por via oral, deve ser administrada uma dose de carga de 10 mg/kg IV seguida de 5 mg/kg IV, a cada 8 h. Evitar rápida administração IV. Trocar para administração oral de"
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "5 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Crianças: Gluconato de quinidina na mesma posologia e recomendações dos adultos em associação com clindamicina 20 mg/kg/dia por via oral, divida em 3 tomas diárias, durante 7 dias. Se o doente não for capaz de tomar a medicação por via oral, deve ser administrada uma dose de carga de 10 mg/kg IV seguida de 5 mg/kg IV, a cada 8 h. Evitar rápida administração IV. Trocar para administração oral de"
+      }
+    }
+  ]
+}

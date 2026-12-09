@@ -1,0 +1,53 @@
+{
+  "documento": "flagyl-250mg-comprimido-revestidos.pdf",
+  "sha256": "209ec69a4523f2caf403f6a6850e2021409c0d340e6e342578bc36355e0db588",
+  "apresentacoes_extraidas": [
+    {
+      "id": "rcm-b38ccfb2fde4b0322747",
+      "nome": "Flagyl",
+      "substancia_ativa": "metronidazol",
+      "apresentacao": "250 mg comprimido revestidos",
+      "fonte_catalogo": "RCM · flagyl-250mg-comprimido-revestidos.pdf"
+    }
+  ],
+  "versao_propostas": 5,
+  "estado": "pendente_revisao",
+  "secao_4_2_encontrada": true,
+  "paginas_sem_texto": [],
+  "candidatos": [
+    {
+      "tipo": "dose_diaria_por_peso",
+      "expressao": "40 mg/Kg/dia",
+      "intervalo": {
+        "minimo": 40.0,
+        "maximo": 40.0,
+        "unidade": "mg/kg/dia"
+      },
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_diaria_por_peso",
+        "dose": {
+          "minimo": 40.0,
+          "maximo": 40.0,
+          "unidade": "mg/kg/dia"
+        },
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          2
+        ],
+        "excerto": "Segundo o critério médico de 20 a 40 mg/Kg/dia habitualmente divididos por 2 a 3 administrações. A duração do tratamento é para igual situação clínica, idêntica à do adulto."
+      }
+    }
+  ]
+}

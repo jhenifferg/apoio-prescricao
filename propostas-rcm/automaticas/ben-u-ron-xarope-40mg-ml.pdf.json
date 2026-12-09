@@ -1,0 +1,149 @@
+{
+  "documento": "ben-u-ron-xarope-40mg-ml.pdf",
+  "sha256": "e412b132061545a073c6998e0294dbadfe647490aceb564618c5ecd6979be565",
+  "apresentacoes_extraidas": [],
+  "versao_propostas": 5,
+  "estado": "pendente_revisao",
+  "secao_4_2_encontrada": true,
+  "paginas_sem_texto": [],
+  "candidatos": [
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "0 – 20 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          1
+        ],
+        "excerto": "A dose a admin is trar depe nde da idade e do peso corporal do doente. A dose ú n ica habi tua l é de  1 0 – 20 mg/kg  de  peso corpora l, até um  má xi mo de 60  mg/ kg de  peso corporal de  dose tota l d iária."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "60  mg/ kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          1
+        ],
+        "excerto": "A dose a admin is trar depe nde da idade e do peso corporal do doente. A dose ú n ica habi tua l é de  1 0 – 20 mg/kg  de  peso corpora l, até um  má xi mo de 60  mg/ kg de  peso corporal de  dose tota l d iária."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "5 mg /Kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          2,
+          3
+        ],
+        "excerto": "Dose i ndi vid ual  exe mp lif ica ti va (dose de para ce tamol  corre sponde nt e) Peso corporal  Tomar de  6  em  6 horas (aprox. 1 5 mg /Kg) Tomar de 8 em 8 horas (20 mg/Kg) Dose Máxi ma D iária (24 horas) (dose de paraceta mol correspond en te) (aprox. 6 0 mg /Kg) 3 Kg 1,0 ml (40 mg de paraceta mol) 1,5 ml (60 mg d e paraceta mol) Até  4, 5 m l (18 0 mg de paraceta mol) 4 Kg 1,5 ml (60 mg de paraceta mol) 2,0 ml (80 mg d e paraceta mol) Até  6, 0 m l (24 0 mg de paraceta mol) 5 Kg 1,75  m l (70 mg de paraceta mol) 2,5 ml (10 0 mg de paraceta mol) Até  7, 5 m l (30 0 mg de paraceta mol) 6 Kg 2,25  m l (90 mg de paraceta mol) 3,0 ml (12 0 mg de paraceta mol) Até  9, 0 m l (36 0 mg de paraceta mol) 7 Kg 2,5 ml (10 0 mg  de paraceta mol) 3,5 ml (14 0 mg de paraceta mol) Até  1 0,5 ml (42 0 mg de paraceta mol) 8 Kg 3,0 ml (12 0 mg  de paraceta mol) 4,0 ml (16 0 mg de paraceta mol) Até  1 2,0 ml (48 0 mg de paraceta mol) 9 Kg 3,25  m l (13 0 mg  de paraceta mol) 4,5 ml (18 0 mg de paraceta mol) Até  1 3,5 ml (54 0 mg de paraceta mol) 10 Kg 3,75  m l (15 0 mg  de paraceta mol) 5,0 ml (20 0 mg de paraceta mol) Até  1 5,0 ml (60 0 mg de paraceta mol) 11 a  1 2 Kg 4,0 a  4,5  m l (16 0 a 18 0 mg  de paraceta mol) 5,5 a  6,0  m l (22 0 a 24 0 mg d e paraceta mol) Até  1 6,5 a  1 8,0 m l (66 0 a 72 0 mg de paraceta mol) 13 a  1 5 Kg 4,75  a 5,5 ml (19 0 a 22 0 mg  de paraceta mol) 6,5 a  7,5  m l (26 0 a 30 0 mg d e paraceta mol) Até  1 9,5 a  2 2,5 m l (18 0 a 90 0 mg de paraceta mol) 16 a  1 8 Kg 6,0 a  6,7 5 ml (24 0 a 27 0 mg  de paraceta mol) 8,0 a  9,0  m l (32 0 a 36 0 mg d e paraceta mol) Até  2 4,0 a  2 7,0 m l ( 9 60  a  10 80  m g  d e paraceta mol) 19 a  2 1 Kg 7,0 a  7,7 5 ml (28 0 a 31 0 mg  de paraceta mol) 9,5 a  1 0,5 ml (38 0 a 42 0 mg d e paraceta mol) Até  2 8,5 a  3 1,5 m l (11 40 a 12 60 mg de paraceta mol) 22 a  2 5 Kg 8,25  a 9,25  m l (33 0 a 37 0 mg  de paraceta mol) 11,0  a 12,5  m l (44 0 a 50 0 mg d e paraceta mol) Até  3 3,0 a  3 7,5 m l (13 20 a 15 00 mg de paraceta mol) 26 a  2 9 Kg 9,75  a 10,7 5 ml (39 0 a 43 0 mg  de paraceta mol) 13,0  a 14,5  m l (52 0 a 58 0 mg d e paraceta mol) Até  3 9,0 a  4 3,5 m l (15 60 a 17 40 mg de paraceta mol) APROV ADO EM 14- 12 -2 02 0 INFARM ED"
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "20 mg/Kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          2,
+          3
+        ],
+        "excerto": "Dose i ndi vid ual  exe mp lif ica ti va (dose de para ce tamol  corre sponde nt e) Peso corporal  Tomar de  6  em  6 horas (aprox. 1 5 mg /Kg) Tomar de 8 em 8 horas (20 mg/Kg) Dose Máxi ma D iária (24 horas) (dose de paraceta mol correspond en te) (aprox. 6 0 mg /Kg) 3 Kg 1,0 ml (40 mg de paraceta mol) 1,5 ml (60 mg d e paraceta mol) Até  4, 5 m l (18 0 mg de paraceta mol) 4 Kg 1,5 ml (60 mg de paraceta mol) 2,0 ml (80 mg d e paraceta mol) Até  6, 0 m l (24 0 mg de paraceta mol) 5 Kg 1,75  m l (70 mg de paraceta mol) 2,5 ml (10 0 mg de paraceta mol) Até  7, 5 m l (30 0 mg de paraceta mol) 6 Kg 2,25  m l (90 mg de paraceta mol) 3,0 ml (12 0 mg de paraceta mol) Até  9, 0 m l (36 0 mg de paraceta mol) 7 Kg 2,5 ml (10 0 mg  de paraceta mol) 3,5 ml (14 0 mg de paraceta mol) Até  1 0,5 ml (42 0 mg de paraceta mol) 8 Kg 3,0 ml (12 0 mg  de paraceta mol) 4,0 ml (16 0 mg de paraceta mol) Até  1 2,0 ml (48 0 mg de paraceta mol) 9 Kg 3,25  m l (13 0 mg  de paraceta mol) 4,5 ml (18 0 mg de paraceta mol) Até  1 3,5 ml (54 0 mg de paraceta mol) 10 Kg 3,75  m l (15 0 mg  de paraceta mol) 5,0 ml (20 0 mg de paraceta mol) Até  1 5,0 ml (60 0 mg de paraceta mol) 11 a  1 2 Kg 4,0 a  4,5  m l (16 0 a 18 0 mg  de paraceta mol) 5,5 a  6,0  m l (22 0 a 24 0 mg d e paraceta mol) Até  1 6,5 a  1 8,0 m l (66 0 a 72 0 mg de paraceta mol) 13 a  1 5 Kg 4,75  a 5,5 ml (19 0 a 22 0 mg  de paraceta mol) 6,5 a  7,5  m l (26 0 a 30 0 mg d e paraceta mol) Até  1 9,5 a  2 2,5 m l (18 0 a 90 0 mg de paraceta mol) 16 a  1 8 Kg 6,0 a  6,7 5 ml (24 0 a 27 0 mg  de paraceta mol) 8,0 a  9,0  m l (32 0 a 36 0 mg d e paraceta mol) Até  2 4,0 a  2 7,0 m l ( 9 60  a  10 80  m g  d e paraceta mol) 19 a  2 1 Kg 7,0 a  7,7 5 ml (28 0 a 31 0 mg  de paraceta mol) 9,5 a  1 0,5 ml (38 0 a 42 0 mg d e paraceta mol) Até  2 8,5 a  3 1,5 m l (11 40 a 12 60 mg de paraceta mol) 22 a  2 5 Kg 8,25  a 9,25  m l (33 0 a 37 0 mg  de paraceta mol) 11,0  a 12,5  m l (44 0 a 50 0 mg d e paraceta mol) Até  3 3,0 a  3 7,5 m l (13 20 a 15 00 mg de paraceta mol) 26 a  2 9 Kg 9,75  a 10,7 5 ml (39 0 a 43 0 mg  de paraceta mol) 13,0  a 14,5  m l (52 0 a 58 0 mg d e paraceta mol) Até  3 9,0 a  4 3,5 m l (15 60 a 17 40 mg de paraceta mol) APROV ADO EM 14- 12 -2 02 0 INFARM ED"
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "0 mg /Kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          2,
+          3
+        ],
+        "excerto": "Dose i ndi vid ual  exe mp lif ica ti va (dose de para ce tamol  corre sponde nt e) Peso corporal  Tomar de  6  em  6 horas (aprox. 1 5 mg /Kg) Tomar de 8 em 8 horas (20 mg/Kg) Dose Máxi ma D iária (24 horas) (dose de paraceta mol correspond en te) (aprox. 6 0 mg /Kg) 3 Kg 1,0 ml (40 mg de paraceta mol) 1,5 ml (60 mg d e paraceta mol) Até  4, 5 m l (18 0 mg de paraceta mol) 4 Kg 1,5 ml (60 mg de paraceta mol) 2,0 ml (80 mg d e paraceta mol) Até  6, 0 m l (24 0 mg de paraceta mol) 5 Kg 1,75  m l (70 mg de paraceta mol) 2,5 ml (10 0 mg de paraceta mol) Até  7, 5 m l (30 0 mg de paraceta mol) 6 Kg 2,25  m l (90 mg de paraceta mol) 3,0 ml (12 0 mg de paraceta mol) Até  9, 0 m l (36 0 mg de paraceta mol) 7 Kg 2,5 ml (10 0 mg  de paraceta mol) 3,5 ml (14 0 mg de paraceta mol) Até  1 0,5 ml (42 0 mg de paraceta mol) 8 Kg 3,0 ml (12 0 mg  de paraceta mol) 4,0 ml (16 0 mg de paraceta mol) Até  1 2,0 ml (48 0 mg de paraceta mol) 9 Kg 3,25  m l (13 0 mg  de paraceta mol) 4,5 ml (18 0 mg de paraceta mol) Até  1 3,5 ml (54 0 mg de paraceta mol) 10 Kg 3,75  m l (15 0 mg  de paraceta mol) 5,0 ml (20 0 mg de paraceta mol) Até  1 5,0 ml (60 0 mg de paraceta mol) 11 a  1 2 Kg 4,0 a  4,5  m l (16 0 a 18 0 mg  de paraceta mol) 5,5 a  6,0  m l (22 0 a 24 0 mg d e paraceta mol) Até  1 6,5 a  1 8,0 m l (66 0 a 72 0 mg de paraceta mol) 13 a  1 5 Kg 4,75  a 5,5 ml (19 0 a 22 0 mg  de paraceta mol) 6,5 a  7,5  m l (26 0 a 30 0 mg d e paraceta mol) Até  1 9,5 a  2 2,5 m l (18 0 a 90 0 mg de paraceta mol) 16 a  1 8 Kg 6,0 a  6,7 5 ml (24 0 a 27 0 mg  de paraceta mol) 8,0 a  9,0  m l (32 0 a 36 0 mg d e paraceta mol) Até  2 4,0 a  2 7,0 m l ( 9 60  a  10 80  m g  d e paraceta mol) 19 a  2 1 Kg 7,0 a  7,7 5 ml (28 0 a 31 0 mg  de paraceta mol) 9,5 a  1 0,5 ml (38 0 a 42 0 mg d e paraceta mol) Até  2 8,5 a  3 1,5 m l (11 40 a 12 60 mg de paraceta mol) 22 a  2 5 Kg 8,25  a 9,25  m l (33 0 a 37 0 mg  de paraceta mol) 11,0  a 12,5  m l (44 0 a 50 0 mg d e paraceta mol) Até  3 3,0 a  3 7,5 m l (13 20 a 15 00 mg de paraceta mol) 26 a  2 9 Kg 9,75  a 10,7 5 ml (39 0 a 43 0 mg  de paraceta mol) 13,0  a 14,5  m l (52 0 a 58 0 mg d e paraceta mol) Até  3 9,0 a  4 3,5 m l (15 60 a 17 40 mg de paraceta mol) APROV ADO EM 14- 12 -2 02 0 INFARM ED"
+      }
+    }
+  ]
+}

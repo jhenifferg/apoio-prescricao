@@ -1,0 +1,102 @@
+{
+  "documento": "augmentin-duo-400mg-57mg-5ml.pdf",
+  "sha256": "eb57a6490227e82c547a0e2b3778e52946609a2e61501085cea095df463fb6f8",
+  "apresentacoes_extraidas": [
+    {
+      "id": "rcm-ebe8a8127c7f9a548dd2",
+      "nome": "Augmentin Duo",
+      "substancia_ativa": "amoxicilina + ácido clavulânico",
+      "apresentacao": "400 mg/57 mg/5 ml, pó para suspensão oral (sabor a morango)",
+      "fonte_catalogo": "RCM · augmentin-duo-400mg-57mg-5ml.pdf"
+    }
+  ],
+  "versao_propostas": 5,
+  "estado": "pendente_revisao",
+  "secao_4_2_encontrada": true,
+  "paginas_sem_texto": [],
+  "candidatos": [
+    {
+      "tipo": "dose_por_peso_multicomponente",
+      "expressao": "25 mg/3,6 mg/kg/dia a 45 mg/6,4 mg/kg/dia",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_multicomponente",
+        "dose": null,
+        "administracoes_por_dia": [
+          2
+        ],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          2
+        ],
+        "excerto": "• 25 mg/3,6 mg/kg/dia a 45 mg/6,4 mg/kg/dia divididos por 2 doses;"
+      }
+    },
+    {
+      "tipo": "dose_por_peso_multicomponente",
+      "expressao": "70 mg/10 mg/kg/dia",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_multicomponente",
+        "dose": null,
+        "administracoes_por_dia": [
+          2
+        ],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "• até 70 mg/10 mg/kg/dia divididos por 2 doses pode ser considerado para algumas infeções (tais como otite média, sinusite e infeções do trato respiratório inferior)."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_multicomponente",
+      "expressao": "45 mg/6,4 mg/kg/dia",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_multicomponente",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Não estão disponíveis dados clínicos para dosagens superiores a 45 mg/6,4 mg/kg/dia de formulações de Augmentin 7:1 em crianças com idade inferior a 2 anos. Não estão disponíveis dados clínicos para formulações de Augmentin 7:1 em crianças com idade inferior a 2 meses. Consequentemente, não poderão ser feitas recomendações de dose para esta população."
+      }
+    }
+  ]
+}

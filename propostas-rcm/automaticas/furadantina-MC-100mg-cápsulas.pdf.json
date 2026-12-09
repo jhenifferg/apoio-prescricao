@@ -1,0 +1,202 @@
+{
+  "documento": "furadantina-MC-100mg-cápsulas.pdf",
+  "sha256": "25d2db5250dfb588c3429ce905979e9b29314b0ea75eb653230a29bac45536c8",
+  "apresentacoes_extraidas": [
+    {
+      "id": "rcm-34bd39347bd1d2fe8378",
+      "nome": "Furadantina MC",
+      "substancia_ativa": "macrocristais de nitrofurantoína",
+      "apresentacao": "100 mg cápsulas.",
+      "fonte_catalogo": "RCM · furadantina-MC-100mg-cápsulas.pdf"
+    }
+  ],
+  "versao_propostas": 5,
+  "estado": "pendente_revisao",
+  "secao_4_2_encontrada": true,
+  "paginas_sem_texto": [],
+  "candidatos": [
+    {
+      "tipo": "dose_fixa",
+      "expressao": "100 mg, 3-4 vezes por dia",
+      "intervalo": {
+        "minimo": 100.0,
+        "maximo": 100.0,
+        "unidade": "mg por administração"
+      },
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_fixa",
+        "dose": {
+          "minimo": 100.0,
+          "maximo": 100.0,
+          "unidade": "mg por administração"
+        },
+        "administracoes_por_dia": [
+          3,
+          4
+        ],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites, duração e ajustes no RCM."
+        ],
+        "frequencia_intervalo": [
+          3,
+          4
+        ],
+        "populacoes": [
+          "adultos"
+        ],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null,
+        "finalidade": null,
+        "horario": null,
+        "notas_duracao": [
+          "O tratamento deve ser mantido, em regra, durante 1 semana, ou pelo menos 3 dias após a esterilização da urina"
+        ]
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          1
+        ],
+        "excerto": "Adultos: 100 mg, 3-4 vezes por dia. O tratamento deve ser mantido, em regra, durante 1 semana, ou pelo menos 3 dias após a esterilização da urina. Para a terapêutica supressora a longo prazo, 1 x cápsula de 100 mg por dia, ao deitar, geralmente é suficiente. A medicação deve continuar durante pelo menos 1 semana, e durante pelo menos 3 dias após se obter urina estéril. Por vezes é necessário o tratamento com doses a este nível durante mais de 14 dias."
+      }
+    },
+    {
+      "tipo": "dose_fixa",
+      "expressao": "100 mg por dia",
+      "intervalo": {
+        "minimo": 100.0,
+        "maximo": 100.0,
+        "unidade": "mg por administração"
+      },
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_fixa",
+        "dose": {
+          "minimo": 100.0,
+          "maximo": 100.0,
+          "unidade": "mg por administração"
+        },
+        "administracoes_por_dia": [
+          1
+        ],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites, duração e ajustes no RCM."
+        ],
+        "frequencia_intervalo": [
+          1,
+          1
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null,
+        "finalidade": "supressao_profilaxia",
+        "horario": "ao deitar",
+        "notas_duracao": [
+          "A medicação deve continuar durante pelo menos 1 semana, e durante pelo menos 3 dias após se obter urina estéril",
+          "Por vezes é necessário o tratamento com doses a este nível durante mais de 14 dias"
+        ]
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          1
+        ],
+        "excerto": "Adultos: 100 mg, 3-4 vezes por dia. O tratamento deve ser mantido, em regra, durante 1 semana, ou pelo menos 3 dias após a esterilização da urina. Para a terapêutica supressora a longo prazo, 1 x cápsula de 100 mg por dia, ao deitar, geralmente é suficiente. A medicação deve continuar durante pelo menos 1 semana, e durante pelo menos 3 dias após se obter urina estéril. Por vezes é necessário o tratamento com doses a este nível durante mais de 14 dias."
+      }
+    },
+    {
+      "tipo": "dose_fixa",
+      "expressao": "100 mg",
+      "intervalo": {
+        "minimo": 100.0,
+        "maximo": 100.0,
+        "unidade": "mg por administração"
+      },
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_fixa",
+        "dose": {
+          "minimo": 100.0,
+          "maximo": 100.0,
+          "unidade": "mg por administração"
+        },
+        "administracoes_por_dia": [
+          1
+        ],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites, duração e ajustes no RCM."
+        ],
+        "frequencia_intervalo": [
+          1,
+          1
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null,
+        "finalidade": "supressao_profilaxia",
+        "horario": "ao deitar",
+        "notas_duracao": []
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          1
+        ],
+        "excerto": "Administração na profilaxia e supressão Quando o tratamento se justifica, sugere-se uma dose diária de 100 mg ao deitar, dependendo da idade e peso do doente."
+      }
+    },
+    {
+      "tipo": "precaucao",
+      "expressao": "Doentes idosos A nitrofurantoína deve ser utilizada com precaução nos doentes idosos (Ver secção 4.4)",
+      "intervalo": null,
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          1,
+          2
+        ],
+        "excerto": "Doentes idosos A nitrofurantoína deve ser utilizada com precaução nos doentes idosos (Ver secção 4.4)."
+      },
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "precaucao",
+        "populacao": "idosos",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "mensagem": "Doentes idosos A nitrofurantoína deve ser utilizada com precaução nos doentes idosos (Ver secção 4.4)",
+        "idade_maxima_exclusiva_anos": null,
+        "pendencias": [
+          "Confirmar o âmbito da informação no RCM."
+        ]
+      }
+    },
+    {
+      "tipo": "restricao_utilizacao",
+      "expressao": "População pediátrica Não existe utilização relevante de nitrofurantoína na população pediátrica para as infeções urinárias",
+      "intervalo": null,
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          2
+        ],
+        "excerto": "População pediátrica Não existe utilização relevante de nitrofurantoína na população pediátrica para as infeções urinárias. …………………………………………………………………………………………. Modo de administração Apenas para uso oral."
+      },
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "restricao_utilizacao",
+        "populacao": "pediatrica",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "mensagem": "População pediátrica Não existe utilização relevante de nitrofurantoína na população pediátrica para as infeções urinárias",
+        "idade_maxima_exclusiva_anos": null,
+        "pendencias": [
+          "Confirmar o âmbito da informação no RCM."
+        ]
+      }
+    }
+  ]
+}

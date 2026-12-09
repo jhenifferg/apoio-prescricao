@@ -1,0 +1,349 @@
+{
+  "documento": "vibramicina-100mg-comprimido-dispersível..pdf",
+  "sha256": "3babbebd3045fc72f6fc6494249e1b626de742a8fb1c7c356ca9ef3d3e1a2f87",
+  "apresentacoes_extraidas": [
+    {
+      "id": "rcm-261a1c05d6bf1babd8da",
+      "nome": "Vibramicina",
+      "substancia_ativa": "doxiciclina base",
+      "apresentacao": "100 mg comprimido dispersível.",
+      "fonte_catalogo": "RCM · vibramicina-100mg-comprimido-dispersível..pdf"
+    }
+  ],
+  "versao_propostas": 5,
+  "estado": "pendente_revisao",
+  "secao_4_2_encontrada": true,
+  "paginas_sem_texto": [],
+  "candidatos": [
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "4,4 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [
+          "criancas"
+        ],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "A utilização de doxiciclina no tratamento de infeções agudas em crianças com idades entre os 8 e inferior a 12 anos deve ser cuidadosamente justificada, em situações para as quais não estão disponíveis outros fármacos ou os que existem não são provavelmente eficazes ou estão contraindicados. Nestas circunstâncias, as doses recomendadas para o tratamento de infeções agudas são: - Em crianças com peso igual ou inferior a 45 kg, a dose inicial é de 4,4 mg/kg (administrada de uma só vez ou dividida em duas tomas). A dose de manutenção é de 2,2  mg/kg (administrada de uma só vez ou dividida em duas tomas). No controlo de infeções mais graves, pode administrar-se até 4,4 mg/kg, ao longo do período de tratamento. - Crianças com peso superior a 45  kg devem ser tratadas com a dose recomendada para adultos."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "2,2  mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "A utilização de doxiciclina no tratamento de infeções agudas em crianças com idades entre os 8 e inferior a 12 anos deve ser cuidadosamente justificada, em situações para as quais não estão disponíveis outros fármacos ou os que existem não são provavelmente eficazes ou estão contraindicados. Nestas circunstâncias, as doses recomendadas para o tratamento de infeções agudas são: - Em crianças com peso igual ou inferior a 45 kg, a dose inicial é de 4,4 mg/kg (administrada de uma só vez ou dividida em duas tomas). A dose de manutenção é de 2,2  mg/kg (administrada de uma só vez ou dividida em duas tomas). No controlo de infeções mais graves, pode administrar-se até 4,4 mg/kg, ao longo do período de tratamento. - Crianças com peso superior a 45  kg devem ser tratadas com a dose recomendada para adultos."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "4,4 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "A utilização de doxiciclina no tratamento de infeções agudas em crianças com idades entre os 8 e inferior a 12 anos deve ser cuidadosamente justificada, em situações para as quais não estão disponíveis outros fármacos ou os que existem não são provavelmente eficazes ou estão contraindicados. Nestas circunstâncias, as doses recomendadas para o tratamento de infeções agudas são: - Em crianças com peso igual ou inferior a 45 kg, a dose inicial é de 4,4 mg/kg (administrada de uma só vez ou dividida em duas tomas). A dose de manutenção é de 2,2  mg/kg (administrada de uma só vez ou dividida em duas tomas). No controlo de infeções mais graves, pode administrar-se até 4,4 mg/kg, ao longo do período de tratamento. - Crianças com peso superior a 45  kg devem ser tratadas com a dose recomendada para adultos."
+      }
+    },
+    {
+      "tipo": "restricao_idade",
+      "expressao": "Utilização em crianças desde o nascimento até uma idade inferior aos 8 anos A doxicilina não deve ser utilizada em crianças com menos de 8 anos de idade devido ao risco de alteração da cor dos dentes (ver secções 4.4 e 4.8)",
+      "intervalo": null,
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Utilização em crianças desde o nascimento até uma idade inferior aos 8 anos A doxicilina não deve ser utilizada em crianças com menos de 8 anos de idade devido ao risco de alteração da cor dos dentes (ver secções 4.4 e 4.8)."
+      },
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "restricao_idade",
+        "populacao": null,
+        "dose": null,
+        "administracoes_por_dia": [],
+        "mensagem": "Utilização em crianças desde o nascimento até uma idade inferior aos 8 anos A doxicilina não deve ser utilizada em crianças com menos de 8 anos de idade devido ao risco de alteração da cor dos dentes (ver secções 4.4 e 4.8)",
+        "idade_maxima_exclusiva_anos": 8,
+        "pendencias": [
+          "Confirmar o âmbito da informação no RCM."
+        ]
+      }
+    },
+    {
+      "tipo": "dose_fixa",
+      "expressao": "200  mg por dia",
+      "intervalo": {
+        "minimo": 200.0,
+        "maximo": 200.0,
+        "unidade": "mg/dia"
+      },
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_fixa",
+        "dose": {
+          "minimo": 200.0,
+          "maximo": 200.0,
+          "unidade": "mg/dia"
+        },
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites, duração e ajustes no RCM."
+        ],
+        "frequencia_intervalo": [],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null,
+        "finalidade": null,
+        "horario": null,
+        "notas_duracao": []
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          4
+        ],
+        "excerto": "No tratamento da malária causada por P. falciparum resistente à cloroquina: 200  mg por dia durante pelo menos 7 dias. Atendendo à gravidade potencial da infeção, deve administrar-se em associação com a doxiciclina um esquizontocida de efeito rápido como se ja a quinina. A dose recomendada de quinina varia em diferentes regiões."
+      }
+    },
+    {
+      "tipo": "dose_fixa",
+      "expressao": "100  mg por dia",
+      "intervalo": {
+        "minimo": 100.0,
+        "maximo": 100.0,
+        "unidade": "mg/dia"
+      },
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_fixa",
+        "dose": {
+          "minimo": 100.0,
+          "maximo": 100.0,
+          "unidade": "mg/dia"
+        },
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites, duração e ajustes no RCM."
+        ],
+        "frequencia_intervalo": [],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null,
+        "finalidade": "supressao_profilaxia",
+        "horario": null,
+        "notas_duracao": [
+          "A profilaxia deve ser prosseguida durante a estadia e durante 4 semanas após o doente ter deixado a zona atingida por malária"
+        ]
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          4,
+          5
+        ],
+        "excerto": "Na profilaxia da malária: 100  mg por dia, nos adultos. Nas crianças com mais de 8 anos, a dose é de 2 mg/kg, uma vez por dia, até à dose do adulto. A profilaxia pode começar 1-2 dias antes da viagem para uma zona atingida por malária. A profilaxia deve ser prosseguida durante a estadia e durante 4 semanas após o doente ter deixado a zona atingida por malária."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "2 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [
+          "criancas"
+        ],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          4,
+          5
+        ],
+        "excerto": "Na profilaxia da malária: 100  mg por dia, nos adultos. Nas crianças com mais de 8 anos, a dose é de 2 mg/kg, uma vez por dia, até à dose do adulto. A profilaxia pode começar 1-2 dias antes da viagem para uma zona atingida por malária. A profilaxia deve ser prosseguida durante a estadia e durante 4 semanas após o doente ter deixado a zona atingida por malária."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "2,2 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [
+          "criancas"
+        ],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          5
+        ],
+        "excerto": "CRIANÇAS: a dose de doxiciclina a administrar, em associação com um ou dois antibióticos com atividade in vitro contra a estirpe em causa, para crianças com peso corporal inferior a 45 kg, é de 2,2 mg/kg de peso corporal, por via intravenosa, duas vezes por dia, durante 60 dias. Crianças com 45  kg ou mais devem seguir a mesma posologia que os adultos. Nas crianças a terapêutica pode ser substituída por monoterapia com 100  mg de doxiciclina por via oral, duas vezes por dia, de modo a completar 60 dias de ter apêutica, após a situação clínica estabilizar e se o microrganismo responsável for resistente a outros antibióticos com melhor perfil de segurança neste grupo etário (ver secção 4.4 Utilização em crianças)."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "2,2  mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [
+          "criancas"
+        ],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          5
+        ],
+        "excerto": "CRIANÇAS: Se houver suspeita de que o microrganismo responsável é resistente a outros antibióticos com melhor perfil de segurança neste grupo etário, a dose de doxiciclina, para crianças com peso corporal inferior a 45  kg, é de 2,2  mg/kg de peso corporal p or via oral duas vezes por dia durante 60 dias. Crianças com 45  kg ou mais devem seguir a mesma posologia que os adultos. Após melhoria clínica e se o microrganismo isolado se revelar sensível à penicilina, a terapêutica pode ser alterada para amoxicilina,  de modo a completar 60 dias de terapêutica (ver secção 4.4 Utilização em crianças)."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "2,2 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [
+          "criancas"
+        ],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          6
+        ],
+        "excerto": "CRIANÇAS: para crianças com peso corporal inferior a 45  kg, a dose a administrar é de 2,2 mg/kg de peso corporal, por via oral, duas vezes por dia, durante 60 dias. Crianças com 45 kg ou mais devem seguir a mesma posologia que os adultos. Se o microrganism o isolado se revelar sensível à penicilina, a terapêutica pode ser alterada para amoxicilina, de modo a completar 60 dias de terapêutica (ver secção 4.4 Utilização em crianças)."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "2,2 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [
+          "criancas"
+        ],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          6
+        ],
+        "excerto": "CRIANÇAS: para crianças com peso corporal inferior a 45 kg, a dose a administrar é de 2,2 mg/kg de peso corporal, duas vezes por dia. Crianças com 45 kg ou mais devem seguir a mesma posologia que os adultos. (ver secção 4.4, Utilização em crianças)."
+      }
+    }
+  ]
+}

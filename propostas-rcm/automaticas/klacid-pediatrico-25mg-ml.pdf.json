@@ -1,0 +1,79 @@
+{
+  "documento": "klacid-pediatrico-25mg-ml.pdf",
+  "sha256": "e309d379955ff25839f834a53a60d630f0d83144238343c76eddc6dc74318b3f",
+  "apresentacoes_extraidas": [
+    {
+      "id": "rcm-0da87a69bf2a0cf9115b",
+      "nome": "Klacid Pediátrico",
+      "substancia_ativa": "claritromicina",
+      "apresentacao": "25 mg/ml granulado para suspensão oral",
+      "fonte_catalogo": "RCM · klacid-pediatrico-25mg-ml.pdf"
+    }
+  ],
+  "versao_propostas": 5,
+  "estado": "pendente_revisao",
+  "secao_4_2_encontrada": true,
+  "paginas_sem_texto": [],
+  "candidatos": [
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "7,5 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [
+          2
+        ],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose."
+        ],
+        "populacoes": [
+          "criancas"
+        ],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          2
+        ],
+        "excerto": "A posologia diária recomendada para o Klacid Pediátrico, em crianças dos 6 meses aos 12 anos, é 7,5 mg/kg de peso corporal, 2xdia. Nos casos de infeções mais graves, esta posologia pode ser aumentada até um máximo de 500 mg, duas vezes por dia para infeções não micobacterianas. A duração média do tratamento é de 5 - 10 dias dependendo do patogénico envolvido e da gravidade da situação clínica."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "7,5 mg/kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [
+          2
+        ],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose."
+        ],
+        "populacoes": [
+          "criancas"
+        ],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          3
+        ],
+        "excerto": "Colher-medida de 5 ml TABELA POSOLÓGICA para crianças (com base no peso corporal) Peso corporal (kg)* Dose administrada, 2xdia 8-11 0,5 12-19 1 20-29 1,5 30-40 2 * Nas crianças com peso <8 kg a posologia deve ser determinada em função do peso (aproximadamente 7,5 mg/kg 2xdia)"
+      }
+    }
+  ]
+}

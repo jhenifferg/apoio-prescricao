@@ -1,0 +1,109 @@
+{
+  "documento": "brufen-sem-acucar-20mg-ml.pdf",
+  "sha256": "b4af08e5d36e076c7e88fa6d902dfd6bf5210fb94f9307f3f37ed95d74c61439",
+  "apresentacoes_extraidas": [
+    {
+      "id": "rcm-8380b292763ef26f1a46",
+      "nome": "Brufen Sem Açúcar",
+      "substancia_ativa": "ibuprofeno",
+      "apresentacao": "20 mg/ml suspensão oral",
+      "fonte_catalogo": "RCM · brufen-sem-acucar-20mg-ml.pdf"
+    }
+  ],
+  "versao_propostas": 5,
+  "estado": "pendente_revisao",
+  "secao_4_2_encontrada": true,
+  "paginas_sem_texto": [],
+  "candidatos": [
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "30 mg/ Kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          2
+        ],
+        "excerto": "Brufen Sem Açúcar não é recomendado a crianças com menos de 3 meses de idade ou com peso corporal inferior a 5 kg., dado que não existem dados suficientes para suportar a sua utilização neste grupo etário. A administração por via oral é apenas destinado a tratamentos de curta duração. Se for necessário administrar este medicamento a crianças mais de 3 dias, ou se os sintomas se agravarem, deve-se consultar o médico. A dose máxima diária recomendada é de 20 mg-30 mg/ Kg de peso corporal/dia dividida em 3 a 4 administrações. O intervalo entre as doses deve ser de, pelo menos, 6 horas."
+      }
+    },
+    {
+      "tipo": "dose_por_peso_periodicidade_a_confirmar",
+      "expressao": "5 mg/Kg",
+      "intervalo": null,
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_por_peso_periodicidade_a_confirmar",
+        "dose": null,
+        "administracoes_por_dia": [
+          3,
+          4
+        ],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a unidade, os limites ou os componentes da dose."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          2
+        ],
+        "excerto": "- Dos 3 aos 6 meses (peso> 5Kg): 5 mg/Kg - 3 vezes por dia - Dos 6 meses a 1 ano: 2.5 ml (50 mg) – 3 vezes por dia. - Crianças de 1 a 2 anos: 2.5 ml (50 mg) – 3 a 4 vezes por dia. - Crianças de 3 a 7 anos: 5 ml (100 mg) – 3 a 4 vezes por dia. - Crianças de 8 a 12 anos: 10 ml (200 mg) –3 a 4 vezes por dia."
+      }
+    },
+    {
+      "tipo": "dose_diaria_por_peso",
+      "expressao": "40 mg/Kg/dia",
+      "intervalo": {
+        "minimo": 40.0,
+        "maximo": 40.0,
+        "unidade": "mg/kg/dia"
+      },
+      "regra_proposta": {
+        "estado": "pendente_revisao",
+        "tipo_calculo": "dose_diaria_por_peso",
+        "dose": {
+          "minimo": 40.0,
+          "maximo": 40.0,
+          "unidade": "mg/kg/dia"
+        },
+        "administracoes_por_dia": [],
+        "frequencia_preferencial": null,
+        "pendencias": [
+          "Confirmar indicação, população, apresentação, limites e ajustes no RCM.",
+          "Confirmar a frequência de administração."
+        ],
+        "populacoes": [],
+        "idade_minima_anos": null,
+        "idade_maxima_exclusiva_anos": null
+      },
+      "fonte": {
+        "secao": "4.2",
+        "paginas": [
+          2
+        ],
+        "excerto": "No tratamento da artrite idiopática juvenil podem ser necessárias doses superiores, não se ultrapassando a dose de 40 mg/Kg/dia de ibuprofeno."
+      }
+    }
+  ]
+}
