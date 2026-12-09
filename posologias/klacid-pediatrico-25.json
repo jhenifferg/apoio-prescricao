@@ -1,0 +1,62 @@
+{
+  "id": "klacid-pediatrico-25",
+  "estado": "por_validar",
+  "origem": "Leitura do RCM assistida por IA; revisão clínica pendente.",
+  "fonte": {
+    "documento": "klacid-pediatrico-25mg-ml.pdf",
+    "sha256": "e309d379955ff25839f834a53a60d630f0d83144238343c76eddc6dc74318b3f",
+    "secao": "4.2"
+  },
+  "exclusoes": [
+    {
+      "populacao": [
+        {
+          "idade_meses_max": 6
+        }
+      ],
+      "motivo": "Os ensaios do RCM incluem crianças a partir dos 6 meses.",
+      "excerto": "Foram efetuados ensaios clínicos com claritromicina suspensão pediátrica em crianças com 6 meses a 12 anos de idade."
+    }
+  ],
+  "notas": [],
+  "nome": "Klacid Pediátrico",
+  "substancia": "claritromicina",
+  "apresentacao": "25 mg/ml granulado para suspensão oral",
+  "via": "oral",
+  "componente_dose": "claritromicina",
+  "concentracao": {
+    "mg": 25,
+    "por": "mL"
+  },
+  "esquemas": [
+    {
+      "id": "6-meses-12-anos",
+      "descricao": "Crianças dos 6 meses aos 12 anos",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_min": 6,
+          "idade_meses_max": 144
+        }
+      ],
+      "dose": {
+        "tipo": "mg_kg_toma",
+        "min": 7.5,
+        "max": 7.5
+      },
+      "tomas_dia": [
+        2
+      ],
+      "limites": {
+        "max_mg_toma": 500,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [
+        "Em infeções mais graves pode aumentar-se até 500 mg duas vezes por dia."
+      ],
+      "pagina": 1,
+      "excerto": "A posologia diária recomendada para o Klacid Pediátrico, em crianças dos 6 meses aos 12 anos, é 7,5 mg/kg de peso corporal, 2xdia."
+    }
+  ]
+}

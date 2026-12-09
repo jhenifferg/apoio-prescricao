@@ -1,0 +1,13 @@
+[
+  {"caso": "10 anos, 30 kg: manutenção 2,2 mg/kg/dia", "idade": 10, "unidade": "anos", "peso": 30,
+   "estado": "calculado", "esquema": "8-12-anos-manutencao", "tomas_dia": 1, "mg_toma": [66, 66], "quantidade_toma": [0.66, 0.66]},
+  {"caso": "10 anos, 30 kg: 1.º dia 4,4 mg/kg", "idade": 10, "unidade": "anos", "peso": 30,
+   "estado": "calculado", "esquema": "8-12-anos-inicial", "tomas_dia": 2, "mg_toma": [66, 66]},
+  {"caso": "10 anos, 50 kg: segue a dose de adulto", "idade": 10, "unidade": "anos", "peso": 50,
+   "estado": "calculado", "esquema": "adulto-manutencao", "tomas_dia": 1, "mg_toma": [100, 100], "quantidade_toma": [1, 1]},
+  {"caso": "14 anos: 200 mg no 1.º dia", "idade": 14, "unidade": "anos", "peso": 50,
+   "estado": "calculado", "esquema": "adulto-inicial", "tomas_dia": 2, "mg_toma": [100, 100]},
+  {"caso": "5 anos: só a indicação febre das montanhas rochosas, com aviso", "idade": 5, "unidade": "anos", "peso": 18,
+   "estado": "calculado", "esquemas": ["febre-montanhas-rochosas-criancas"], "aviso_contem": "8 anos"},
+  {"caso": "peso inválido", "idade": 10, "unidade": "anos", "peso": -3, "estado": "dados_invalidos"}
+]

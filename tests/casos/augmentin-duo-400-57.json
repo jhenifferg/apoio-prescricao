@@ -1,0 +1,14 @@
+[
+  {"caso": "4 anos, 16 kg: 25–45 mg/kg/dia em 2 tomas", "idade": 4, "unidade": "anos", "peso": 16,
+   "estado": "calculado", "esquema": "criancas-menos-40kg", "tomas_dia": 2,
+   "mg_toma": [200, 360], "quantidade_toma": [2.5, 4.5]},
+  {"caso": "4 anos, 16 kg: dose alta aparece como alternativa", "idade": 4, "unidade": "anos", "peso": 16,
+   "estado": "calculado", "esquema": "dose-alta", "tomas_dia": 2, "mg_toma": [560, 560], "quantidade_toma": [7, 7]},
+  {"caso": "18 meses: sem dose alta (sem dados abaixo dos 2 anos)", "idade": 18, "unidade": "meses", "peso": 11,
+   "estado": "calculado", "esquemas": ["criancas-menos-40kg"]},
+  {"caso": "1 mês: sem recomendação", "idade": 1, "unidade": "meses", "peso": 4,
+   "estado": "sem_dose", "mensagem_contem": "2 meses"},
+  {"caso": "40 kg: usar formulação de adulto", "idade": 11, "unidade": "anos", "peso": 40,
+   "estado": "sem_dose", "mensagem_contem": "adultos"},
+  {"caso": "sem peso", "idade": 4, "unidade": "anos", "peso": null, "estado": "dados_em_falta"}
+]

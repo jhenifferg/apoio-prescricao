@@ -1,0 +1,6 @@
+[
+  {"caso": "criança: sem uso pediátrico relevante", "idade": 7, "unidade": "anos", "peso": 22,
+   "estado": "sem_dose", "mensagem_contem": "pediátrica"},
+  {"caso": "adulto: 100 mg 4x/dia", "idade": 35, "unidade": "anos", "peso": 60,
+   "estado": "calculado", "esquema": "adultos", "tomas_dia": 4, "mg_toma": [100, 100], "quantidade_toma": [1, 1]}
+]

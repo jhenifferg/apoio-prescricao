@@ -1,0 +1,11 @@
+[
+  {"caso": "recém-nascido 10 dias, 3,2 kg: 4–7 mg/kg/dia em toma única", "idade": 10, "unidade": "dias", "peso": 3.2,
+   "estado": "calculado", "esquema": "recem-nascidos", "tomas_dia": 1, "mg_toma": [12.8, 22.4], "quantidade_toma": [0.32, 0.56]},
+  {"caso": "bebé 6 meses, 7 kg: 4,5–7,5 mg/kg/dia", "idade": 6, "unidade": "meses", "peso": 7,
+   "estado": "calculado", "esquema": "bebes", "tomas_dia": 1, "mg_toma": [31.5, 52.5]},
+  {"caso": "bebé 6 meses, 7 kg: em 2 tomas", "idade": 6, "unidade": "meses", "peso": 7,
+   "estado": "calculado", "esquema": "bebes", "tomas_dia": 2, "mg_toma": [15.75, 26.25]},
+  {"caso": "5 anos, 20 kg: 3–6 mg/kg/dia", "idade": 5, "unidade": "anos", "peso": 20,
+   "estado": "calculado", "esquema": "criancas-adultos", "tomas_dia": 1, "mg_toma": [60, 120], "quantidade_toma": [1.5, 3]},
+  {"caso": "idade em falta", "idade": null, "unidade": "anos", "peso": 20, "estado": "dados_em_falta"}
+]

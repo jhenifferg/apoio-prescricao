@@ -1,0 +1,60 @@
+{
+  "id": "furadantina-mc-100",
+  "estado": "por_validar",
+  "origem": "Leitura do RCM assistida por IA; revisão clínica pendente.",
+  "fonte": {
+    "documento": "furadantina-MC-100mg-cápsulas.pdf",
+    "sha256": "25d2db5250dfb588c3429ce905979e9b29314b0ea75eb653230a29bac45536c8",
+    "secao": "4.2"
+  },
+  "exclusoes": [
+    {
+      "populacao": [
+        {
+          "idade_meses_max": 216
+        }
+      ],
+      "motivo": "O RCM não tem utilização relevante na população pediátrica.",
+      "excerto": "Não existe utilização relevante de nitrofurantoína na população pediátrica para as infeções urinárias."
+    }
+  ],
+  "notas": [],
+  "nome": "Furadantina MC",
+  "substancia": "nitrofurantoína",
+  "apresentacao": "100 mg cápsulas",
+  "via": "oral",
+  "componente_dose": "nitrofurantoína",
+  "concentracao": {
+    "mg": 100,
+    "por": "cápsula"
+  },
+  "esquemas": [
+    {
+      "id": "adultos",
+      "descricao": "Adultos",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_min": 216
+        }
+      ],
+      "dose": {
+        "tipo": "mg_toma",
+        "min": 100,
+        "max": 100
+      },
+      "tomas_dia": [
+        3,
+        4
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [],
+      "pagina": 1,
+      "excerto": "Adultos: 100 mg, 3-4 vezes por dia."
+    }
+  ]
+}

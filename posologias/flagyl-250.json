@@ -1,0 +1,53 @@
+{
+  "id": "flagyl-250",
+  "estado": "por_validar",
+  "origem": "Leitura do RCM assistida por IA; revisão clínica pendente.",
+  "fonte": {
+    "documento": "flagyl-250mg-comprimido-revestidos.pdf",
+    "sha256": "209ec69a4523f2caf403f6a6850e2021409c0d340e6e342578bc36355e0db588",
+    "secao": "4.2"
+  },
+  "exclusoes": [],
+  "notas": [
+    "Os esquemas de adulto dependem da indicação (tricomoníase, amibíase, giardíase, anaeróbios) e não foram estruturados.",
+    "Máximo de 4 g/dia aplicado ao esquema pediátrico."
+  ],
+  "nome": "Flagyl",
+  "substancia": "metronidazol",
+  "apresentacao": "250 mg comprimidos revestidos",
+  "via": "oral",
+  "componente_dose": "metronidazol",
+  "concentracao": {
+    "mg": 250,
+    "por": "comprimido"
+  },
+  "esquemas": [
+    {
+      "id": "pediatria",
+      "descricao": "População pediátrica",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_max": 216
+        }
+      ],
+      "dose": {
+        "tipo": "mg_kg_dia",
+        "min": 20,
+        "max": 40
+      },
+      "tomas_dia": [
+        2,
+        3
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": 4000,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [],
+      "pagina": 2,
+      "excerto": "Segundo o critério médico de 20 a 40 mg/Kg/dia habitualmente divididos por 2 a 3 administrações."
+    }
+  ]
+}

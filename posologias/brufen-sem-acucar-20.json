@@ -1,0 +1,206 @@
+{
+  "id": "brufen-sem-acucar-20",
+  "estado": "por_validar",
+  "origem": "Leitura do RCM assistida por IA; revisão clínica pendente.",
+  "fonte": {
+    "documento": "brufen-sem-acucar-20mg-ml.pdf",
+    "sha256": "b4af08e5d36e076c7e88fa6d902dfd6bf5210fb94f9307f3f37ed95d74c61439",
+    "secao": "4.2"
+  },
+  "exclusoes": [
+    {
+      "populacao": [
+        {
+          "idade_meses_max": 3
+        },
+        {
+          "peso_kg_max": 5
+        }
+      ],
+      "motivo": "Não recomendado abaixo dos 3 meses ou com menos de 5 kg.",
+      "excerto": "Brufen Sem Açúcar não é recomendado a crianças com menos de 3 meses de idade ou com peso corporal inferior a 5 kg."
+    }
+  ],
+  "notas": [
+    "«1 a 2 anos» foi lido como até aos 3 anos (exclusive), «3 a 7» até aos 8 e «8 a 12» até aos 13, para não deixar idades sem esquema.",
+    "Máximo pediátrico de 30 mg/kg/dia aplicado a todos os esquemas pediátricos.",
+    "O RCM não dá dose para adolescentes dos 13 aos 17 anos fora do máximo de 2.400 mg/dia."
+  ],
+  "nome": "Brufen Sem Açúcar",
+  "substancia": "ibuprofeno",
+  "apresentacao": "20 mg/ml suspensão oral",
+  "via": "oral",
+  "componente_dose": "ibuprofeno",
+  "concentracao": {
+    "mg": 20,
+    "por": "mL"
+  },
+  "esquemas": [
+    {
+      "id": "3-6-meses",
+      "descricao": "Dos 3 aos 6 meses (peso > 5 kg)",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_min": 3,
+          "idade_meses_max": 6,
+          "peso_kg_min": 5,
+          "peso_min_inclusivo": false
+        }
+      ],
+      "dose": {
+        "tipo": "mg_kg_toma",
+        "min": 5,
+        "max": 5
+      },
+      "tomas_dia": [
+        3
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": 30
+      },
+      "avisos": [],
+      "pagina": 2,
+      "excerto": "- Dos 3 aos 6 meses (peso> 5Kg): 5 mg/Kg - 3 vezes por dia"
+    },
+    {
+      "id": "6-meses-1-ano",
+      "descricao": "Dos 6 meses a 1 ano",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_min": 6,
+          "idade_meses_max": 12
+        }
+      ],
+      "dose": {
+        "tipo": "mg_toma",
+        "min": 50,
+        "max": 50
+      },
+      "tomas_dia": [
+        3
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": 30
+      },
+      "avisos": [],
+      "pagina": 2,
+      "excerto": "- Dos 6 meses a 1 ano: 2.5 ml (50 mg) – 3 vezes por dia."
+    },
+    {
+      "id": "1-2-anos",
+      "descricao": "Crianças de 1 a 2 anos",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_min": 12,
+          "idade_meses_max": 36
+        }
+      ],
+      "dose": {
+        "tipo": "mg_toma",
+        "min": 50,
+        "max": 50
+      },
+      "tomas_dia": [
+        3,
+        4
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": 30
+      },
+      "avisos": [],
+      "pagina": 2,
+      "excerto": "- Crianças de 1 a 2 anos: 2.5 ml (50 mg) – 3 a 4 vezes por dia."
+    },
+    {
+      "id": "3-7-anos",
+      "descricao": "Crianças de 3 a 7 anos",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_min": 36,
+          "idade_meses_max": 96
+        }
+      ],
+      "dose": {
+        "tipo": "mg_toma",
+        "min": 100,
+        "max": 100
+      },
+      "tomas_dia": [
+        3,
+        4
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": 30
+      },
+      "avisos": [],
+      "pagina": 2,
+      "excerto": "- Crianças de 3 a 7 anos: 5 ml (100 mg) – 3 a 4 vezes por dia."
+    },
+    {
+      "id": "8-12-anos",
+      "descricao": "Crianças de 8 a 12 anos",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_min": 96,
+          "idade_meses_max": 156
+        }
+      ],
+      "dose": {
+        "tipo": "mg_toma",
+        "min": 200,
+        "max": 200
+      },
+      "tomas_dia": [
+        3,
+        4
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": 30
+      },
+      "avisos": [],
+      "pagina": 2,
+      "excerto": "- Crianças de 8 a 12 anos: 10 ml (200 mg) –3 a 4 vezes por dia."
+    },
+    {
+      "id": "adultos",
+      "descricao": "Adultos com dificuldade de deglutição",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_min": 216
+        }
+      ],
+      "dose": {
+        "tipo": "mg_toma",
+        "min": 300,
+        "max": 300
+      },
+      "tomas_dia": [
+        4
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": 2400,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [],
+      "pagina": 1,
+      "excerto": "pode administrar-se Brufen Sem Açúcar na dose de 15 ml (300 mg) – 4 vezes por dia."
+    }
+  ]
+}

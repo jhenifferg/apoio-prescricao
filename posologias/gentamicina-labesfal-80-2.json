@@ -1,0 +1,109 @@
+{
+  "id": "gentamicina-labesfal-80-2",
+  "estado": "por_validar",
+  "origem": "Leitura do RCM assistida por IA; revisão clínica pendente.",
+  "fonte": {
+    "documento": "gentamicina-labesfal-80mg-2ml.pdf",
+    "sha256": "766b6983a374b11e9dd39a5528e2921374a75d2a2f9100536cd216de8c5be0f2",
+    "secao": "4.2"
+  },
+  "exclusoes": [],
+  "notas": [
+    "O RCM não diz até que idade se fala de «bebés»; usou-se até 1 ano.",
+    "Ajuste à função renal descrito no RCM ainda não estruturado."
+  ],
+  "nome": "Gentamicina Labesfal",
+  "substancia": "gentamicina",
+  "apresentacao": "80 mg/2 ml solução injetável",
+  "via": "intramuscular ou intravenosa",
+  "componente_dose": "gentamicina",
+  "concentracao": {
+    "mg": 40,
+    "por": "mL"
+  },
+  "esquemas": [
+    {
+      "id": "recem-nascidos",
+      "descricao": "Recém-nascidos",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_max": 1
+        }
+      ],
+      "dose": {
+        "tipo": "mg_kg_dia",
+        "min": 4,
+        "max": 7
+      },
+      "tomas_dia": [
+        1
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [],
+      "pagina": 2,
+      "excerto": "A dose diária em recém-nascidos é de 4-7 mg/kg de peso corporal. Dada a maior semivida, os recém-nascidos devem receber a dose diária necessária numa dose única."
+    },
+    {
+      "id": "bebes",
+      "descricao": "Bebés após o primeiro mês",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_min": 1,
+          "idade_meses_max": 12
+        }
+      ],
+      "dose": {
+        "tipo": "mg_kg_dia",
+        "min": 4.5,
+        "max": 7.5
+      },
+      "tomas_dia": [
+        1,
+        2
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [],
+      "pagina": 2,
+      "excerto": "A dose diária em bebés após o primeiro mês de vida é 4,5-7,5 mg/kg de peso corporal em uma (preferencial) ou até duas doses únicas."
+    },
+    {
+      "id": "criancas-adultos",
+      "descricao": "Crianças, adolescentes e adultos",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_min": 12
+        }
+      ],
+      "dose": {
+        "tipo": "mg_kg_dia",
+        "min": 3,
+        "max": 6
+      },
+      "tomas_dia": [
+        1,
+        2
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [
+        "Doses para função renal normal."
+      ],
+      "pagina": 2,
+      "excerto": "A dose diária recomendada nas crianças, adolescentes e adultos, com função renal normal, é 3-6 mg/kg de peso corporal por dia em uma (preferencial) ou até duas doses únicas."
+    }
+  ]
+}

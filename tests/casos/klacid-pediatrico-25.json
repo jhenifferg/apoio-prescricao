@@ -1,0 +1,13 @@
+[
+  {"caso": "10 kg: tabela do RCM dá 75 mg 2x/dia", "idade": 2, "unidade": "anos", "peso": 10,
+   "estado": "calculado", "esquema": "6-meses-12-anos", "tomas_dia": 2, "mg_toma": [75, 75], "quantidade_toma": [3, 3]},
+  {"caso": "20 kg: tabela do RCM dá 150 mg 2x/dia", "idade": 6, "unidade": "anos", "peso": 20,
+   "estado": "calculado", "esquema": "6-meses-12-anos", "tomas_dia": 2, "mg_toma": [150, 150], "quantidade_toma": [6, 6]},
+  {"caso": "80 kg: limitado a 500 mg por toma", "idade": 11, "unidade": "anos", "peso": 80,
+   "estado": "calculado", "esquema": "6-meses-12-anos", "tomas_dia": 2, "mg_toma": [500, 500], "quantidade_toma": [20, 20],
+   "limitado": true},
+  {"caso": "4 meses: abaixo dos 6 meses", "idade": 4, "unidade": "meses", "peso": 6,
+   "estado": "sem_dose", "mensagem_contem": "6 meses"},
+  {"caso": "12 anos: fora da faixa pediátrica do RCM", "idade": 12, "unidade": "anos", "peso": 40,
+   "estado": "sem_dose"}
+]

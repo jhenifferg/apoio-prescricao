@@ -1,0 +1,14 @@
+[
+  {"caso": "10 kg, de 8 em 8 h: tabela do RCM dá 200 mg = 5,0 ml", "idade": 1, "unidade": "anos", "peso": 10,
+   "estado": "calculado", "esquema": "habitual", "tomas_dia": 3, "mg_toma": [100, 200], "quantidade_toma": [2.5, 5]},
+  {"caso": "10 kg, de 6 em 6 h: tabela do RCM dá 150 mg = 3,75 ml (limite de 60 mg/kg/dia)", "idade": 1, "unidade": "anos", "peso": 10,
+   "estado": "calculado", "esquema": "habitual", "tomas_dia": 4, "mg_toma": [100, 150], "quantidade_toma": [2.5, 3.75],
+   "limitado": true},
+  {"caso": "30 kg, de 8 em 8 h: tabela do RCM dá 600 mg = 15 ml", "idade": 9, "unidade": "anos", "peso": 30,
+   "estado": "calculado", "esquema": "habitual", "tomas_dia": 3, "mg_toma": [300, 600], "quantidade_toma": [7.5, 15]},
+  {"caso": "4 kg, de 6 em 6 h: tabela do RCM dá 60 mg = 1,5 ml", "idade": 4, "unidade": "meses", "peso": 4,
+   "estado": "calculado", "esquema": "habitual", "tomas_dia": 4, "mg_toma": [40, 60], "quantidade_toma": [1, 1.5]},
+  {"caso": "exatamente 3 meses: o RCM diz «com mais de 3 meses»", "idade": 3, "unidade": "meses", "peso": 5.5,
+   "estado": "sem_dose", "mensagem_contem": "3 meses"},
+  {"caso": "recém-nascido", "idade": 10, "unidade": "dias", "peso": 3.4, "estado": "sem_dose"}
+]

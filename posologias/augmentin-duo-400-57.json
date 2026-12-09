@@ -1,0 +1,101 @@
+{
+  "id": "augmentin-duo-400-57",
+  "estado": "por_validar",
+  "origem": "Leitura do RCM assistida por IA; revisão clínica pendente.",
+  "fonte": {
+    "documento": "augmentin-duo-400mg-57mg-5ml.pdf",
+    "sha256": "eb57a6490227e82c547a0e2b3778e52946609a2e61501085cea095df463fb6f8",
+    "secao": "4.2"
+  },
+  "exclusoes": [
+    {
+      "populacao": [
+        {
+          "idade_meses_max": 2
+        }
+      ],
+      "motivo": "Sem recomendação de dose desta formulação abaixo dos 2 meses.",
+      "excerto": "Não estão disponíveis dados clínicos para formulações de Augmentin 7:1 em crianças com idade inferior a 2 meses."
+    },
+    {
+      "populacao": [
+        {
+          "peso_kg_min": 40
+        }
+      ],
+      "motivo": "Crianças com 40 kg ou mais devem usar as formulações de Augmentin para adultos.",
+      "excerto": "Crianças ≥ 40 kg devem ser tratadas com as formulações de Augmentin para adultos."
+    }
+  ],
+  "notas": [
+    "Doses expressas em amoxicilina; o ácido clavulânico acompanha na proporção 7:1.",
+    "O RCM não indica o mínimo do esquema de dose alta; mostra-se «até 70 mg/kg/dia»."
+  ],
+  "nome": "Augmentin Duo",
+  "substancia": "amoxicilina + ácido clavulânico",
+  "apresentacao": "400 mg/57 mg/5 ml, pó para suspensão oral",
+  "via": "oral",
+  "componente_dose": "amoxicilina",
+  "concentracao": {
+    "mg": 80,
+    "por": "mL"
+  },
+  "esquemas": [
+    {
+      "id": "criancas-menos-40kg",
+      "descricao": "Crianças < 40 kg",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_min": 2,
+          "peso_kg_max": 40
+        }
+      ],
+      "dose": {
+        "tipo": "mg_kg_dia",
+        "min": 25,
+        "max": 45
+      },
+      "tomas_dia": [
+        2
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [],
+      "pagina": 2,
+      "excerto": "25 mg/3,6 mg/kg/dia a 45 mg/6,4 mg/kg/dia divididos por 2 doses;"
+    },
+    {
+      "id": "dose-alta",
+      "descricao": "Dose alta (até 70 mg/kg/dia)",
+      "indicacao": "Otite média, sinusite e infeções do trato respiratório inferior",
+      "populacao": [
+        {
+          "idade_meses_min": 24,
+          "peso_kg_max": 40
+        }
+      ],
+      "dose": {
+        "tipo": "mg_kg_dia",
+        "min": null,
+        "max": 70
+      },
+      "tomas_dia": [
+        2
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [
+        "Sem dados clínicos acima de 45 mg/kg/dia em crianças com menos de 2 anos."
+      ],
+      "pagina": 2,
+      "excerto": "até 70 mg/10 mg/kg/dia divididos por 2 doses pode ser considerado para algumas infeções (tais como otite média, sinusite e infeções do trato respiratório inferior)."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "dalacin-c-150",
+  "estado": "por_validar",
+  "origem": "Leitura do RCM assistida por IA; revisão clínica pendente.",
+  "fonte": {
+    "documento": "dalacin-c-150mg-cápsulas.pdf",
+    "sha256": "5ed2c3903f48ff458fcce80bdb748fd4ad8f75541b3fb022fa3c225ed7c6a115",
+    "secao": "4.2"
+  },
+  "exclusoes": [],
+  "notas": [
+    "O RCM não define a idade de «Crianças»; usou-se menos de 18 anos.",
+    "Esquemas por indicação específica (malária, toxoplasmose, etc.) não foram estruturados."
+  ],
+  "nome": "Dalacin C",
+  "substancia": "clindamicina",
+  "apresentacao": "150 mg cápsulas",
+  "via": "oral",
+  "componente_dose": "clindamicina",
+  "concentracao": {
+    "mg": 150,
+    "por": "cápsula"
+  },
+  "esquemas": [
+    {
+      "id": "criancas",
+      "descricao": "Crianças",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_max": 216
+        }
+      ],
+      "dose": {
+        "tipo": "mg_kg_dia",
+        "min": 8,
+        "max": 25
+      },
+      "tomas_dia": [
+        3,
+        4
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [
+        "Só em crianças capazes de engolir cápsulas; as cápsulas podem não permitir a dose exata em mg/kg."
+      ],
+      "pagina": 2,
+      "excerto": "Doses de 8-25 mg/kg/dia em 3 ou 4 doses iguais"
+    },
+    {
+      "id": "adultos",
+      "descricao": "Adultos",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_min": 216
+        }
+      ],
+      "dose": {
+        "tipo": "mg_dia",
+        "min": 600,
+        "max": 1800
+      },
+      "tomas_dia": [
+        2,
+        3,
+        4
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [],
+      "pagina": 2,
+      "excerto": "600-1800 mg/dia divididos em 2, 3 ou 4 doses iguais."
+    }
+  ]
+}

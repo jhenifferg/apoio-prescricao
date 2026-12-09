@@ -1,0 +1,8 @@
+[
+  {"caso": "8 anos, 25 kg: 8–25 mg/kg/dia em 3 tomas", "idade": 8, "unidade": "anos", "peso": 25,
+   "estado": "calculado", "esquema": "criancas", "tomas_dia": 3, "mg_toma": [66.667, 208.333], "quantidade_toma": [0.444, 1.389]},
+  {"caso": "8 anos, 25 kg: em 4 tomas", "idade": 8, "unidade": "anos", "peso": 25,
+   "estado": "calculado", "esquema": "criancas", "tomas_dia": 4, "mg_toma": [50, 156.25]},
+  {"caso": "adulto: 600–1800 mg/dia em 2 tomas", "idade": 30, "unidade": "anos", "peso": 70,
+   "estado": "calculado", "esquema": "adultos", "tomas_dia": 2, "mg_toma": [300, 900], "quantidade_toma": [2, 6]}
+]

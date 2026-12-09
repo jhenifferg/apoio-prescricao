@@ -1,0 +1,19 @@
+[
+  {"caso": "4 meses, 6 kg: 5 mg/kg 3x/dia", "idade": 4, "unidade": "meses", "peso": 6,
+   "estado": "calculado", "esquema": "3-6-meses", "tomas_dia": 3, "mg_toma": [30, 30], "quantidade_toma": [1.5, 1.5]},
+  {"caso": "9 meses, 8 kg: 2,5 ml 3x/dia", "idade": 9, "unidade": "meses", "peso": 8,
+   "estado": "calculado", "esquema": "6-meses-1-ano", "tomas_dia": 3, "mg_toma": [50, 50], "quantidade_toma": [2.5, 2.5]},
+  {"caso": "5 anos, 18 kg: 5 ml 3x/dia", "idade": 5, "unidade": "anos", "peso": 18,
+   "estado": "calculado", "esquema": "3-7-anos", "tomas_dia": 3, "mg_toma": [100, 100], "quantidade_toma": [5, 5]},
+  {"caso": "3 anos, 12 kg, 4x/dia: limitado a 30 mg/kg/dia (360 mg) → 90 mg", "idade": 3, "unidade": "anos", "peso": 12,
+   "estado": "calculado", "esquema": "3-7-anos", "tomas_dia": 4, "mg_toma": [90, 90], "quantidade_toma": [4.5, 4.5],
+   "limitado": true},
+  {"caso": "10 anos, 32 kg: 10 ml 3x/dia", "idade": 10, "unidade": "anos", "peso": 32,
+   "estado": "calculado", "esquema": "8-12-anos", "tomas_dia": 3, "mg_toma": [200, 200], "quantidade_toma": [10, 10]},
+  {"caso": "2 meses: não recomendado", "idade": 2, "unidade": "meses", "peso": 5.5,
+   "estado": "sem_dose", "mensagem_contem": "3 meses"},
+  {"caso": "4 meses mas 4,8 kg: não recomendado", "idade": 4, "unidade": "meses", "peso": 4.8,
+   "estado": "sem_dose", "mensagem_contem": "5 kg"},
+  {"caso": "15 anos: o RCM não tem esquema", "idade": 15, "unidade": "anos", "peso": 55,
+   "estado": "sem_dose", "mensagem_contem": "não indica dose"}
+]

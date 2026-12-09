@@ -28,12 +28,38 @@ regra definir um limite de dose, acrescentamos um caso que chegue a esse limite.
 
 separar o cálculo da interface. A app web em React envia o caso à API em python, que aplica a regra validada e devolve o resultado. Para o primeiro teste, os dados do episódio vêm de uma simulação.
 
+## Como funciona agora
+
+```mermaid
+flowchart LR
+    A["RCM em PDF<br/>(pasta local; Infomed no futuro)"] --> B["leitura do texto<br/>secções 1, 2 e 4.2"]
+    B --> C["extração com IA<br/>→ posologia em JSON"]
+    C --> D{"verificação automática<br/>números e excertos estão no PDF?"}
+    D -->|sim| E["posologia por validar"]
+    D -->|não| F["bloqueada para revisão"]
+    E --> G["motor de cálculo único<br/>idade + peso → dose"]
+```
+
+- `posologia/leitura.py` lê o PDF e recorta as secções 1, 2 e 4.2.
+- `posologia/extracao.py` pede ao Claude a posologia no formato de `posologia/esquema.py` e verifica o resultado contra o próprio PDF.
+- `posologia/calculo.py` é o único motor de cálculo. Não tem regras de medicamentos: tudo vem do ficheiro de posologia.
+- `posologias/` tem as 9 posologias da amostra, já conferidas contra os PDFs (estado «por validar» até revisão clínica).
+- `tests/casos/` tem os casos esperados de cada medicamento.
+
+### Acrescentar um medicamento
+
+1. Coloca o PDF em `rcms/originais/`.
+2. Corre `python3 extrair_posologia.py rcms/originais/<ficheiro>.pdf` (precisa de `ant auth login` ou `ANTHROPIC_API_KEY`). O resultado fica em `posologias-extraidas/`. No protótipo web também podes carregar o PDF em «Adicionar medicamento a partir de um RCM».
+3. Revê o JSON e move-o para `posologias/`.
+4. Cria `tests/casos/<id>.json` com 3 a 5 casos (idade, peso, dose esperada) tirados do RCM.
+5. Corre `python3 -m pytest`. Os testes validam o ficheiro, confirmam que cada dose está no PDF, correm os casos e varrem idades de 0 dias a 80 anos e pesos de 1 a 150 kg.
+
+`python3 extrair_posologia.py --todos --comparar` volta a extrair a amostra inteira e mostra as diferenças face às posologias revistas.
+
 ## Protótipo web
 
-Executa `python3 web_app.py` e abre <http://127.0.0.1:8765>. Usa apenas casos fictícios.
+Executa `python3 web_app.py` e abre <http://127.0.0.1:8765>. Indica idade e peso, escolhe o medicamento e a dose aparece logo. «Como foi calculado» mostra a conta e o excerto do RCM. Usa apenas casos fictícios.
 
-## Propostas a partir de um RCM
+## Versão anterior
 
-Instala as dependências com `python -m pip install -r requirements.txt`. No protótipo web, abre **Extrair propostas de um RCM**, carrega um PDF até 10 MB e descarrega o JSON para revisão. Também podes usar `python propor_regras_rcm.py caminho/para/rcm.pdf`.
-
-A extração procura expressões de dose por peso na secção 4.2 de PDFs com texto. Regista o excerto, as páginas e o SHA-256 do documento. As propostas ficam separadas do catálogo e o motor de cálculo continua a usar as regras configuradas nesse catálogo. Indicações, condições de aplicação e frequências precisam de revisão. PDFs digitalizados podem exigir OCR.
+`app.py` (Streamlit), `motor.py`, `medicamentos.json`, `propor_regras_rcm.py` e `importar_rcms.py` são da versão com regras por expressões regulares e ficam por agora para comparação.

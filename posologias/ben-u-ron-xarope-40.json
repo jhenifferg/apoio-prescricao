@@ -1,0 +1,64 @@
+{
+  "id": "ben-u-ron-xarope-40",
+  "estado": "por_validar",
+  "origem": "Leitura do RCM assistida por IA; revisão clínica pendente.",
+  "fonte": {
+    "documento": "ben-u-ron-xarope-40mg-ml.pdf",
+    "sha256": "e412b132061545a073c6998e0294dbadfe647490aceb564618c5ecd6979be565",
+    "secao": "4.2"
+  },
+  "exclusoes": [
+    {
+      "populacao": [
+        {
+          "idade_meses_max": 3,
+          "idade_max_inclusivo": true
+        }
+      ],
+      "motivo": "O RCM indica uso em lactentes com mais de 3 meses.",
+      "excerto": "Paracetamol ben-u-ron é utilizado nos lactentes (com mais de 3 meses), crianças, adolescentes e adultos (incluindo idosos)."
+    }
+  ],
+  "notas": [
+    "Intervalo de 6 a 8 horas (3 a 4 tomas por dia). Com 4 tomas, o máximo diário limita cada toma a 15 mg/kg, como na tabela do RCM."
+  ],
+  "nome": "Ben-u-ron",
+  "substancia": "paracetamol",
+  "apresentacao": "40 mg/ml xarope",
+  "via": "oral",
+  "componente_dose": "paracetamol",
+  "concentracao": {
+    "mg": 40,
+    "por": "mL"
+  },
+  "esquemas": [
+    {
+      "id": "habitual",
+      "descricao": "Dose habitual",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_min": 3,
+          "idade_min_inclusivo": false
+        }
+      ],
+      "dose": {
+        "tipo": "mg_kg_toma",
+        "min": 10,
+        "max": 20
+      },
+      "tomas_dia": [
+        4,
+        3
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": 60
+      },
+      "avisos": [],
+      "pagina": 1,
+      "excerto": "A dose única habitual é de 10 – 20 mg/kg de peso corporal, até um máximo de 60 mg/kg de peso corporal de dose total diária."
+    }
+  ]
+}

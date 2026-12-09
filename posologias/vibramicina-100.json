@@ -1,0 +1,192 @@
+{
+  "id": "vibramicina-100",
+  "estado": "por_validar",
+  "origem": "Leitura do RCM assistida por IA; revisão clínica pendente.",
+  "fonte": {
+    "documento": "vibramicina-100mg-comprimido-dispersível..pdf",
+    "sha256": "3babbebd3045fc72f6fc6494249e1b626de742a8fb1c7c356ca9ef3d3e1a2f87",
+    "secao": "4.2"
+  },
+  "exclusoes": [
+    {
+      "populacao": [
+        {
+          "idade_meses_max": 96
+        }
+      ],
+      "motivo": "Não usar abaixo dos 8 anos (risco de alteração da cor dos dentes).",
+      "excerto": "A doxicilina não deve ser utilizada em crianças com menos de 8 anos de idade devido ao risco de alteração da cor dos dentes (ver secções 4.4 e 4.8)."
+    }
+  ],
+  "notas": [
+    "Os esquemas por indicação (DST, Lyme, malária, carbúnculo, etc.) não foram estruturados, exceto a febre das montanhas rochosas."
+  ],
+  "nome": "Vibramicina",
+  "substancia": "doxiciclina",
+  "apresentacao": "100 mg comprimidos dispersíveis",
+  "via": "oral",
+  "componente_dose": "doxiciclina",
+  "concentracao": {
+    "mg": 100,
+    "por": "comprimido"
+  },
+  "esquemas": [
+    {
+      "id": "8-12-anos-manutencao",
+      "descricao": "Dos 8 aos 12 anos (≤ 45 kg) · manutenção",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_min": 96,
+          "idade_meses_max": 144,
+          "peso_kg_max": 45,
+          "peso_max_inclusivo": true
+        }
+      ],
+      "dose": {
+        "tipo": "mg_kg_dia",
+        "min": 2.2,
+        "max": 2.2
+      },
+      "tomas_dia": [
+        1,
+        2
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [
+        "Uso entre os 8 e os 12 anos deve ser cuidadosamente justificado.",
+        "No 1.º dia a dose é de 4,4 mg/kg."
+      ],
+      "pagina": 2,
+      "excerto": "A dose de manutenção é de 2,2 mg/kg (administrada de uma só vez ou dividida em duas tomas)."
+    },
+    {
+      "id": "8-12-anos-inicial",
+      "descricao": "Dos 8 aos 12 anos (≤ 45 kg) · 1.º dia",
+      "indicacao": "Dose inicial (1.º dia)",
+      "populacao": [
+        {
+          "idade_meses_min": 96,
+          "idade_meses_max": 144,
+          "peso_kg_max": 45,
+          "peso_max_inclusivo": true
+        }
+      ],
+      "dose": {
+        "tipo": "mg_kg_dia",
+        "min": 4.4,
+        "max": 4.4
+      },
+      "tomas_dia": [
+        1,
+        2
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [],
+      "pagina": 2,
+      "excerto": "Em crianças com peso igual ou inferior a 45 kg, a dose inicial é de 4,4 mg/kg (administrada de uma só vez ou dividida em duas tomas)."
+    },
+    {
+      "id": "adulto-manutencao",
+      "descricao": "Adultos e ≥ 12 anos · manutenção",
+      "indicacao": null,
+      "populacao": [
+        {
+          "idade_meses_min": 144
+        },
+        {
+          "idade_meses_min": 96,
+          "peso_kg_min": 45,
+          "peso_min_inclusivo": false
+        }
+      ],
+      "dose": {
+        "tipo": "mg_dia",
+        "min": 100,
+        "max": 100
+      },
+      "tomas_dia": [
+        1,
+        2
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [
+        "Em infeções mais graves mantém-se 200 mg/dia.",
+        "No 1.º dia a dose é de 200 mg."
+      ],
+      "pagina": 2,
+      "excerto": "seguida de uma dose de manutenção de 100 mg diários (administrada de uma só vez ou dividida em duas tomas de 50 mg com o intervalo de 12 horas)."
+    },
+    {
+      "id": "adulto-inicial",
+      "descricao": "Adultos e ≥ 12 anos · 1.º dia",
+      "indicacao": "Dose inicial (1.º dia)",
+      "populacao": [
+        {
+          "idade_meses_min": 144
+        },
+        {
+          "idade_meses_min": 96,
+          "peso_kg_min": 45,
+          "peso_min_inclusivo": false
+        }
+      ],
+      "dose": {
+        "tipo": "mg_dia",
+        "min": 200,
+        "max": 200
+      },
+      "tomas_dia": [
+        1,
+        2
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [],
+      "pagina": 2,
+      "excerto": "é de 200 mg no primeiro dia de tratamento (administrada de uma só vez ou dividida em duas tomas de 100 mg com o intervalo de 12 horas)"
+    },
+    {
+      "id": "febre-montanhas-rochosas-criancas",
+      "descricao": "Febre das montanhas rochosas · crianças < 45 kg",
+      "indicacao": "Febre das montanhas rochosas (todas as idades)",
+      "populacao": [
+        {
+          "peso_kg_max": 45,
+          "idade_meses_max": 216
+        }
+      ],
+      "dose": {
+        "tipo": "mg_kg_toma",
+        "min": 2.2,
+        "max": 2.2
+      },
+      "tomas_dia": [
+        2
+      ],
+      "limites": {
+        "max_mg_toma": null,
+        "max_mg_dia": null,
+        "max_mg_kg_dia": null
+      },
+      "avisos": [],
+      "pagina": 6,
+      "excerto": "CRIANÇAS: para crianças com peso corporal inferior a 45 kg, a dose a administrar é de 2,2 mg/kg de peso corporal, duas vezes por dia."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  {"caso": "6 anos, 20 kg: 20–40 mg/kg/dia em 2 tomas", "idade": 6, "unidade": "anos", "peso": 20,
+   "estado": "calculado", "esquema": "pediatria", "tomas_dia": 2, "mg_toma": [200, 400], "quantidade_toma": [0.8, 1.6]},
+  {"caso": "6 anos, 20 kg: em 3 tomas", "idade": 6, "unidade": "anos", "peso": 20,
+   "estado": "calculado", "esquema": "pediatria", "tomas_dia": 3, "mg_toma": [133.333, 266.667]},
+  {"caso": "16 anos, 110 kg: máximo de 4 g/dia", "idade": 16, "unidade": "anos", "peso": 110,
+   "estado": "calculado", "esquema": "pediatria", "tomas_dia": 2, "mg_toma": [1100, 2000], "limitado": true},
+  {"caso": "adulto: esquemas por indicação ainda não estruturados", "idade": 40, "unidade": "anos", "peso": 70,
+   "estado": "sem_dose"}
+]
