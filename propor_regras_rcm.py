@@ -147,7 +147,27 @@ def propor_regras(leitura):
                     )
                 ):
                     papel_expressao = 'maximo_diario'
+            intervalo_por_administracao = None
+            maximo_diario = None
+
+            if papel_expressao == 'intervalo_por_administracao':
+                minimo = float(ocorrencia['primeiro'].replace(',', '.'))
+                segundo = ocorrencia['segundo']
+                if segundo is not None:
+                    maximo = float(segundo.replace(',', '.'))
+                    if 0 < minimo <= maximo:
+                        intervalo_por_administracao = {
+                            'minimo': minimo,
+                            'maximo': maximo,
+                            'unidade': 'mg/kg',
+                        }
+            elif papel_expressao == 'maximo_diario':
+                valor = float(ocorrencia['primeiro'].replace(',', '.'))
+                if valor > 0 and ocorrencia['segundo'] is None:
+                    maximo_diario = {'valor': valor, 'unidade': 'mg/kg/dia'}
             candidatos.append({
+                'intervalo_por_administracao': intervalo_por_administracao,
+                'maximo_diario': maximo_diario,
                 'tipo': tipo,
                 'expressao': ocorrencia.group(),
                 'papel_expressao': papel_expressao,
